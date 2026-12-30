@@ -1,0 +1,84 @@
+schema_version: "1.0.0"
+project: "cost-aware-recovery"
+locked: true
+
+# Vector bounded termination: n_t = (n_retries, n_tools, n_tokens, t_elapsed) <= B
+vector_budget:
+  B_retries: 4
+  B_tools: 12
+  B_tokens: 16000
+  B_wall_ms: 30000.0
+  abort_code: "BUDGET_EXHAUSTED"
+  abort_action: "AbortGracefully"
+
+# Three fixed latency Service Level Objective (SLO) regimes (ms)
+slo_regimes_ms:
+  strict_300ms: 300.0
+  standard_500ms: 500.0
+  relaxed_2000ms: 2000.0
+
+# Reliability, conformal risk, and tail-latency constraints
+reliability_sla:
+  tau: 0.90
+  tail_latency_quantile: 0.99
+  max_slo_breach_rate: 0.01
+  conformal_alpha: 0.10
+
+# Composite cost model:
+# C(x_t, a) = c_tok(x_t, a) + c_compute(x_t, a) + eta * E[L_e2e(x_t, a)]
+cost_model:
+  eta_usd_per_ms: 0.000002
+  local_cpu_overhead_usd_per_ms: 0.0
+  frontier_models:
+    claude-sonnet-4-5:
+      provider: "anthropic"
+      input_usd_per_1m_tokens: 3.00
+      output_usd_per_1m_tokens: 15.00
+      typical_recovery_input_tokens: 1400
+      typical_recovery_output_tokens: 280
+      reflection_output_tokens: 650
+      typical_net_ms: 140.0
+      typical_inf_ms: 780.0
+    gpt-5-4:
+      provider: "openai"
+      input_usd_per_1m_tokens: 2.50
+      output_usd_per_1m_tokens: 10.00
+      typical_recovery_input_tokens: 1400
+      typical_recovery_output_tokens: 280
+      reflection_output_tokens: 650
+      typical_net_ms: 130.0
+      typical_inf_ms: 720.0
+  local_slm_models:
+    qwen3-4b-q4:
+      hf_repo: "Qwen/Qwen3-4B"
+      quantization: "4bit"
+      gpu_hourly_rate_usd: 0.80
+      typical_inf_ms: 45.0
+      typical_queue_ms: 4.0
+      typical_net_ms: 1.5
+      cold_start_ms: 1800.0
+      typical_input_tokens: 420
+      typical_output_tokens: 96
+    qwen3-8b-q4:
+      hf_repo: "Qwen/Qwen3-8B"
+      quantization: "4bit"
+      gpu_hourly_rate_usd: 0.80
+      typical_inf_ms: 85.0
+      typical_queue_ms: 5.0
+      typical_net_ms: 1.5
+      cold_start_ms: 2600.0
+      typical_input_tokens: 420
+      typical_output_tokens: 96
+
+# Exhaustive four-component latency telemetry invariants
+telemetry:
+  accounting_closure_tolerance_ms: 0.1
+  preferred_clock: "CLOCK_MONOTONIC_RAW"
+  vram_sampling_enabled: true
+  cold_start_reporting:
+    - "all_traffic"
+    - "warm_only"
+  percentiles:
+    - 50
+    - 95
+    - 99

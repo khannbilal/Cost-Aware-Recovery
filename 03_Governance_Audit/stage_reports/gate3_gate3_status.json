@@ -1,0 +1,714 @@
+{
+  "gate_id": "Gate_3",
+  "version": "v2.3_revised",
+  "gate3_passed": true,
+  "alpha": 0.1,
+  "slm_backend": "calibrated_profile",
+  "unique_dcal_tasks": 45,
+  "turn_and_record_totals": {
+    "turns_per_task": 24,
+    "records_per_task": 96,
+    "total_turns": 1080,
+    "total_records": 4320,
+    "fit_tasks": 22,
+    "fit_turns": 528,
+    "fit_records": 2112,
+    "conf_tasks": 23,
+    "conf_turns": 552,
+    "conf_records": 2208
+  },
+  "fit_mutability_counts": {
+    "mutating_idempotent": 7,
+    "mutating_non_idempotent": 5,
+    "read_only": 10
+  },
+  "conf_mutability_counts": {
+    "mutating_idempotent": 8,
+    "mutating_non_idempotent": 6,
+    "read_only": 9
+  },
+  "dcal_independence_warning": "Expanded D_cal counterfactuals increase state/subtype coverage across 45 unique tasks; they do NOT increase independent task sample size (n_tasks remains 45).",
+  "exchangeability_assumption_note": "Task clustering (1 max-score exchangeable unit per unique task_id per stratum) mitigates within-task correlation across repeated counterfactual turns; mutability stratification introduces stratified sampling rather than unconditional IID draws; task-level clustering alone does NOT guarantee exchangeability across D_cal -> D_test shifts or compound-topology shifts. No independent finite-sample coverage claims are made from raw counterfactual record counts (4,320 records / 2,208 conf records).",
+  "dcal_schedules": {
+    "single_step": "stochastic_single_step_x8_seeds",
+    "cal_compound_truncation_then_state": [
+      "syntax_truncation",
+      "state_partial_write_crash"
+    ],
+    "cal_compound_timeout_then_ownership": [
+      "timeout_delay",
+      "semantic_ownership_violation"
+    ],
+    "cal_compound_braces_then_missing_fk": [
+      "syntax_unbalanced_braces",
+      "semantic_missing_fk"
+    ],
+    "cal_compound_valuetype_then_quotes": [
+      "value_type_currency_float",
+      "syntax_single_quotes"
+    ]
+  },
+  "records_per_task_summary": {
+    "min": 96,
+    "median": 96.0,
+    "max": 96,
+    "total": 4320
+  },
+  "records_per_error_signature": {
+    "authorization_mismatch": 440,
+    "missing_entity_fk": 456,
+    "numeric_bound_violation": 108,
+    "probable_destructive_truncation": 456,
+    "recoverable_syntax": 936,
+    "state_http_transient": 260,
+    "state_partial_write": 484,
+    "state_transition_violation": 128,
+    "timeout_deadline": 464,
+    "type_currency_or_float": 460,
+    "type_string_or_int": 92,
+    "unknown_or_ambiguous": 36
+  },
+  "composition": {
+    "single_step_records": 1440,
+    "compound_records": 2880,
+    "total_records": 4320,
+    "single_step_share": 0.3333333333333333,
+    "compound_share": 0.6666666666666666
+  },
+  "calibration_by_signature": {
+    "authorization_mismatch": {
+      "n_records": 228,
+      "mean_p_hat": 0.27104746476667,
+      "empirical_clean_rate": 0.2412280701754386,
+      "gap_pp": -2.9819394591231423
+    },
+    "missing_entity_fk": {
+      "n_records": 232,
+      "mean_p_hat": 0.39947743223639187,
+      "empirical_clean_rate": 0.3793103448275862,
+      "gap_pp": -2.0167087408805684
+    },
+    "numeric_bound_violation": {
+      "n_records": 40,
+      "mean_p_hat": 0.4462725989620737,
+      "empirical_clean_rate": 0.45,
+      "gap_pp": 0.37274010379262923
+    },
+    "probable_destructive_truncation": {
+      "n_records": 236,
+      "mean_p_hat": 0.48431566102971746,
+      "empirical_clean_rate": 0.4491525423728814,
+      "gap_pp": -3.516311865683608
+    },
+    "recoverable_syntax": {
+      "n_records": 472,
+      "mean_p_hat": 0.7417275883014688,
+      "empirical_clean_rate": 0.7415254237288136,
+      "gap_pp": -0.02021645726552057
+    },
+    "state_http_transient": {
+      "n_records": 140,
+      "mean_p_hat": 0.9763126478422081,
+      "empirical_clean_rate": 0.9928571428571429,
+      "gap_pp": 1.6544495014934824
+    },
+    "state_partial_write": {
+      "n_records": 240,
+      "mean_p_hat": 0.9822690680722178,
+      "empirical_clean_rate": 0.9916666666666667,
+      "gap_pp": 0.9397598594448886
+    },
+    "state_transition_violation": {
+      "n_records": 64,
+      "mean_p_hat": 0.4408140921643866,
+      "empirical_clean_rate": 0.453125,
+      "gap_pp": 1.2310907835613394
+    },
+    "timeout_deadline": {
+      "n_records": 240,
+      "mean_p_hat": 0.9752985856716407,
+      "empirical_clean_rate": 0.9875,
+      "gap_pp": 1.2201414328359306
+    },
+    "type_currency_or_float": {
+      "n_records": 244,
+      "mean_p_hat": 0.5614022499060893,
+      "empirical_clean_rate": 0.5286885245901639,
+      "gap_pp": -3.2713725315925424
+    },
+    "type_string_or_int": {
+      "n_records": 56,
+      "mean_p_hat": 0.5463670030751432,
+      "empirical_clean_rate": 0.48214285714285715,
+      "gap_pp": -6.422414593228604
+    },
+    "unknown_or_ambiguous": {
+      "n_records": 16,
+      "mean_p_hat": 0.7309963879687966,
+      "empirical_clean_rate": 0.75,
+      "gap_pp": 1.9003612031203376
+    }
+  },
+  "task_grouped_cv_by_signature": {
+    "authorization_mismatch": {
+      "n_records": 440,
+      "mean_p_hat": 0.25970727744348204,
+      "empirical_clean_rate": 0.2431818181818182,
+      "gap_pp": -1.6525459261663848
+    },
+    "missing_entity_fk": {
+      "n_records": 456,
+      "mean_p_hat": 0.3847169531511416,
+      "empirical_clean_rate": 0.3793859649122807,
+      "gap_pp": -0.5330988238860912
+    },
+    "numeric_bound_violation": {
+      "n_records": 108,
+      "mean_p_hat": 0.43639832084094093,
+      "empirical_clean_rate": 0.4351851851851852,
+      "gap_pp": -0.12131356557557593
+    },
+    "probable_destructive_truncation": {
+      "n_records": 456,
+      "mean_p_hat": 0.4590175265128482,
+      "empirical_clean_rate": 0.44298245614035087,
+      "gap_pp": -1.603507037249735
+    },
+    "recoverable_syntax": {
+      "n_records": 936,
+      "mean_p_hat": 0.7399815732407253,
+      "empirical_clean_rate": 0.7457264957264957,
+      "gap_pp": 0.574492248577041
+    },
+    "state_http_transient": {
+      "n_records": 260,
+      "mean_p_hat": 0.9815170312329339,
+      "empirical_clean_rate": 0.9961538461538462,
+      "gap_pp": 1.4636814920912289
+    },
+    "state_partial_write": {
+      "n_records": 484,
+      "mean_p_hat": 0.9842935257976679,
+      "empirical_clean_rate": 0.9958677685950413,
+      "gap_pp": 1.1574242797373402
+    },
+    "state_transition_violation": {
+      "n_records": 128,
+      "mean_p_hat": 0.44680609986721415,
+      "empirical_clean_rate": 0.4375,
+      "gap_pp": -0.9306099867214146
+    },
+    "timeout_deadline": {
+      "n_records": 464,
+      "mean_p_hat": 0.9771098128679987,
+      "empirical_clean_rate": 0.9913793103448276,
+      "gap_pp": 1.426949747682893
+    },
+    "type_currency_or_float": {
+      "n_records": 460,
+      "mean_p_hat": 0.5420726298952059,
+      "empirical_clean_rate": 0.5413043478260869,
+      "gap_pp": -0.07682820691189418
+    },
+    "type_string_or_int": {
+      "n_records": 92,
+      "mean_p_hat": 0.5132346236341213,
+      "empirical_clean_rate": 0.4782608695652174,
+      "gap_pp": -3.4973754068903906
+    },
+    "unknown_or_ambiguous": {
+      "n_records": 36,
+      "mean_p_hat": 0.7286913819994641,
+      "empirical_clean_rate": 0.75,
+      "gap_pp": 2.130861800053585
+    }
+  },
+  "conformal_unit_mode": "unique_task_id_max_score",
+  "min_nonvacuous_n": 9,
+  "n_strata_total": 60,
+  "unique_tasks_per_stratum": {
+    "SemanticConstraint|mutating_idempotent|DeterministicASTFix": 8,
+    "SemanticConstraint|mutating_idempotent|FrontierReprompt": 8,
+    "SemanticConstraint|mutating_idempotent|LocalSLMPatch": 8,
+    "SemanticConstraint|mutating_idempotent|StateRollback": 8,
+    "SemanticConstraint|mutating_non_idempotent|DeterministicASTFix": 6,
+    "SemanticConstraint|mutating_non_idempotent|FrontierReprompt": 6,
+    "SemanticConstraint|mutating_non_idempotent|LocalSLMPatch": 6,
+    "SemanticConstraint|mutating_non_idempotent|StateRollback": 6,
+    "SemanticConstraint|read_only|DeterministicASTFix": 9,
+    "SemanticConstraint|read_only|FrontierReprompt": 9,
+    "SemanticConstraint|read_only|LocalSLMPatch": 9,
+    "SemanticConstraint|read_only|StateRollback": 9,
+    "StateException|mutating_idempotent|DeterministicASTFix": 8,
+    "StateException|mutating_idempotent|FrontierReprompt": 8,
+    "StateException|mutating_idempotent|LocalSLMPatch": 8,
+    "StateException|mutating_idempotent|StateRollback": 8,
+    "StateException|mutating_non_idempotent|DeterministicASTFix": 6,
+    "StateException|mutating_non_idempotent|FrontierReprompt": 6,
+    "StateException|mutating_non_idempotent|LocalSLMPatch": 6,
+    "StateException|mutating_non_idempotent|StateRollback": 6,
+    "StateException|read_only|DeterministicASTFix": 9,
+    "StateException|read_only|FrontierReprompt": 9,
+    "StateException|read_only|LocalSLMPatch": 9,
+    "StateException|read_only|StateRollback": 9,
+    "Syntax|mutating_idempotent|DeterministicASTFix": 8,
+    "Syntax|mutating_idempotent|FrontierReprompt": 8,
+    "Syntax|mutating_idempotent|LocalSLMPatch": 8,
+    "Syntax|mutating_idempotent|StateRollback": 8,
+    "Syntax|mutating_non_idempotent|DeterministicASTFix": 6,
+    "Syntax|mutating_non_idempotent|FrontierReprompt": 6,
+    "Syntax|mutating_non_idempotent|LocalSLMPatch": 6,
+    "Syntax|mutating_non_idempotent|StateRollback": 6,
+    "Syntax|read_only|DeterministicASTFix": 9,
+    "Syntax|read_only|FrontierReprompt": 9,
+    "Syntax|read_only|LocalSLMPatch": 9,
+    "Syntax|read_only|StateRollback": 9,
+    "Timeout|mutating_idempotent|DeterministicASTFix": 8,
+    "Timeout|mutating_idempotent|FrontierReprompt": 8,
+    "Timeout|mutating_idempotent|LocalSLMPatch": 8,
+    "Timeout|mutating_idempotent|StateRollback": 8,
+    "Timeout|mutating_non_idempotent|DeterministicASTFix": 6,
+    "Timeout|mutating_non_idempotent|FrontierReprompt": 6,
+    "Timeout|mutating_non_idempotent|LocalSLMPatch": 6,
+    "Timeout|mutating_non_idempotent|StateRollback": 6,
+    "Timeout|read_only|DeterministicASTFix": 9,
+    "Timeout|read_only|FrontierReprompt": 9,
+    "Timeout|read_only|LocalSLMPatch": 9,
+    "Timeout|read_only|StateRollback": 9,
+    "ValueType|mutating_idempotent|DeterministicASTFix": 8,
+    "ValueType|mutating_idempotent|FrontierReprompt": 8,
+    "ValueType|mutating_idempotent|LocalSLMPatch": 8,
+    "ValueType|mutating_idempotent|StateRollback": 8,
+    "ValueType|mutating_non_idempotent|DeterministicASTFix": 6,
+    "ValueType|mutating_non_idempotent|FrontierReprompt": 6,
+    "ValueType|mutating_non_idempotent|LocalSLMPatch": 6,
+    "ValueType|mutating_non_idempotent|StateRollback": 6,
+    "ValueType|read_only|DeterministicASTFix": 9,
+    "ValueType|read_only|FrontierReprompt": 9,
+    "ValueType|read_only|LocalSLMPatch": 9,
+    "ValueType|read_only|StateRollback": 9
+  },
+  "stratum_fallback_count": 40,
+  "stratum_fallback_strata": [
+    "SemanticConstraint|mutating_idempotent|DeterministicASTFix",
+    "SemanticConstraint|mutating_idempotent|FrontierReprompt",
+    "SemanticConstraint|mutating_idempotent|LocalSLMPatch",
+    "SemanticConstraint|mutating_idempotent|StateRollback",
+    "SemanticConstraint|mutating_non_idempotent|DeterministicASTFix",
+    "SemanticConstraint|mutating_non_idempotent|FrontierReprompt",
+    "SemanticConstraint|mutating_non_idempotent|LocalSLMPatch",
+    "SemanticConstraint|mutating_non_idempotent|StateRollback",
+    "StateException|mutating_idempotent|DeterministicASTFix",
+    "StateException|mutating_idempotent|FrontierReprompt",
+    "StateException|mutating_idempotent|LocalSLMPatch",
+    "StateException|mutating_idempotent|StateRollback",
+    "StateException|mutating_non_idempotent|DeterministicASTFix",
+    "StateException|mutating_non_idempotent|FrontierReprompt",
+    "StateException|mutating_non_idempotent|LocalSLMPatch",
+    "StateException|mutating_non_idempotent|StateRollback",
+    "Syntax|mutating_idempotent|DeterministicASTFix",
+    "Syntax|mutating_idempotent|FrontierReprompt",
+    "Syntax|mutating_idempotent|LocalSLMPatch",
+    "Syntax|mutating_idempotent|StateRollback",
+    "Syntax|mutating_non_idempotent|DeterministicASTFix",
+    "Syntax|mutating_non_idempotent|FrontierReprompt",
+    "Syntax|mutating_non_idempotent|LocalSLMPatch",
+    "Syntax|mutating_non_idempotent|StateRollback",
+    "Timeout|mutating_idempotent|DeterministicASTFix",
+    "Timeout|mutating_idempotent|FrontierReprompt",
+    "Timeout|mutating_idempotent|LocalSLMPatch",
+    "Timeout|mutating_idempotent|StateRollback",
+    "Timeout|mutating_non_idempotent|DeterministicASTFix",
+    "Timeout|mutating_non_idempotent|FrontierReprompt",
+    "Timeout|mutating_non_idempotent|LocalSLMPatch",
+    "Timeout|mutating_non_idempotent|StateRollback",
+    "ValueType|mutating_idempotent|DeterministicASTFix",
+    "ValueType|mutating_idempotent|FrontierReprompt",
+    "ValueType|mutating_idempotent|LocalSLMPatch",
+    "ValueType|mutating_idempotent|StateRollback",
+    "ValueType|mutating_non_idempotent|DeterministicASTFix",
+    "ValueType|mutating_non_idempotent|FrontierReprompt",
+    "ValueType|mutating_non_idempotent|LocalSLMPatch",
+    "ValueType|mutating_non_idempotent|StateRollback"
+  ],
+  "conformal_coverage_audit_v23": {
+    "fallback_subset_miscoverage_gt_alpha": {
+      "StateException|mutating_idempotent|LocalSLMPatch": 0.125,
+      "Timeout|mutating_idempotent|LocalSLMPatch": 0.125,
+      "ValueType|mutating_idempotent|LocalSLMPatch": 0.125
+    },
+    "marginal_pool_empirical_miscoverage": {
+      "SemanticConstraint|DeterministicASTFix": 0.0,
+      "SemanticConstraint|FrontierReprompt": 0.0,
+      "SemanticConstraint|LocalSLMPatch": 0.0,
+      "SemanticConstraint|StateRollback": 0.0,
+      "StateException|DeterministicASTFix": 0.0,
+      "StateException|FrontierReprompt": 0.0,
+      "StateException|LocalSLMPatch": 0.043478260869565216,
+      "StateException|StateRollback": 0.0,
+      "Syntax|DeterministicASTFix": 0.0,
+      "Syntax|FrontierReprompt": 0.0,
+      "Syntax|LocalSLMPatch": 0.0,
+      "Syntax|StateRollback": 0.0,
+      "Timeout|DeterministicASTFix": 0.0,
+      "Timeout|FrontierReprompt": 0.0,
+      "Timeout|LocalSLMPatch": 0.043478260869565216,
+      "Timeout|StateRollback": 0.0,
+      "ValueType|DeterministicASTFix": 0.0,
+      "ValueType|FrontierReprompt": 0.0,
+      "ValueType|LocalSLMPatch": 0.043478260869565216,
+      "ValueType|StateRollback": 0.0
+    }
+  },
+  "conformal_coverage_audit_dcal_only": {
+    "fallback_subset_miscoverage_gt_alpha": {
+      "StateException|mutating_idempotent|LocalSLMPatch": 0.125,
+      "StateException|mutating_idempotent|StateRollback": 0.125,
+      "Timeout|mutating_idempotent|LocalSLMPatch": 0.125,
+      "Timeout|mutating_idempotent|StateRollback": 0.125,
+      "ValueType|mutating_idempotent|LocalSLMPatch": 0.125
+    },
+    "marginal_pool_empirical_miscoverage": {
+      "SemanticConstraint|DeterministicASTFix": 0.0,
+      "SemanticConstraint|FrontierReprompt": 0.0,
+      "SemanticConstraint|LocalSLMPatch": 0.0,
+      "SemanticConstraint|StateRollback": 0.0,
+      "StateException|DeterministicASTFix": 0.0,
+      "StateException|FrontierReprompt": 0.0,
+      "StateException|LocalSLMPatch": 0.043478260869565216,
+      "StateException|StateRollback": 0.043478260869565216,
+      "Syntax|DeterministicASTFix": 0.0,
+      "Syntax|FrontierReprompt": 0.0,
+      "Syntax|LocalSLMPatch": 0.0,
+      "Syntax|StateRollback": 0.0,
+      "Timeout|DeterministicASTFix": 0.0,
+      "Timeout|FrontierReprompt": 0.0,
+      "Timeout|LocalSLMPatch": 0.043478260869565216,
+      "Timeout|StateRollback": 0.043478260869565216,
+      "ValueType|DeterministicASTFix": 0.0,
+      "ValueType|FrontierReprompt": 0.0,
+      "ValueType|LocalSLMPatch": 0.043478260869565216,
+      "ValueType|StateRollback": 0.0
+    }
+  },
+  "q_hat_lt_alpha_count": 25,
+  "q_hat_lt_alpha_strata": [
+    "SemanticConstraint|read_only|FrontierReprompt",
+    "StateException|mutating_idempotent|DeterministicASTFix",
+    "StateException|mutating_idempotent|LocalSLMPatch",
+    "StateException|mutating_idempotent|StateRollback",
+    "StateException|mutating_non_idempotent|DeterministicASTFix",
+    "StateException|mutating_non_idempotent|LocalSLMPatch",
+    "StateException|mutating_non_idempotent|StateRollback",
+    "StateException|read_only|DeterministicASTFix",
+    "StateException|read_only|FrontierReprompt",
+    "StateException|read_only|LocalSLMPatch",
+    "StateException|read_only|StateRollback",
+    "Syntax|read_only|FrontierReprompt",
+    "Timeout|mutating_idempotent|DeterministicASTFix",
+    "Timeout|mutating_idempotent|LocalSLMPatch",
+    "Timeout|mutating_idempotent|StateRollback",
+    "Timeout|mutating_non_idempotent|DeterministicASTFix",
+    "Timeout|mutating_non_idempotent|LocalSLMPatch",
+    "Timeout|mutating_non_idempotent|StateRollback",
+    "Timeout|read_only|DeterministicASTFix",
+    "Timeout|read_only|LocalSLMPatch",
+    "Timeout|read_only|StateRollback",
+    "ValueType|mutating_idempotent|LocalSLMPatch",
+    "ValueType|mutating_non_idempotent|LocalSLMPatch",
+    "ValueType|read_only|FrontierReprompt",
+    "ValueType|read_only|LocalSLMPatch"
+  ],
+  "task_mean_quantiles_diagnostic": {
+    "SemanticConstraint|mutating_idempotent|DeterministicASTFix": 1.0,
+    "SemanticConstraint|mutating_idempotent|FrontierReprompt": 0.34058113079994,
+    "SemanticConstraint|mutating_idempotent|LocalSLMPatch": 1.0,
+    "SemanticConstraint|mutating_idempotent|StateRollback": 1.0,
+    "SemanticConstraint|mutating_non_idempotent|DeterministicASTFix": 1.0,
+    "SemanticConstraint|mutating_non_idempotent|FrontierReprompt": 0.34058113079994,
+    "SemanticConstraint|mutating_non_idempotent|LocalSLMPatch": 1.0,
+    "SemanticConstraint|mutating_non_idempotent|StateRollback": 1.0,
+    "SemanticConstraint|read_only|DeterministicASTFix": 1.0,
+    "SemanticConstraint|read_only|FrontierReprompt": 0.005710498840947272,
+    "SemanticConstraint|read_only|LocalSLMPatch": 1.0,
+    "SemanticConstraint|read_only|StateRollback": 1.0,
+    "StateException|mutating_idempotent|DeterministicASTFix": 0.03765879489119676,
+    "StateException|mutating_idempotent|FrontierReprompt": 0.253647815305727,
+    "StateException|mutating_idempotent|LocalSLMPatch": 0.034457556855042815,
+    "StateException|mutating_idempotent|StateRollback": 0.06650544278131043,
+    "StateException|mutating_non_idempotent|DeterministicASTFix": 0.03765879489119676,
+    "StateException|mutating_non_idempotent|FrontierReprompt": 0.253647815305727,
+    "StateException|mutating_non_idempotent|LocalSLMPatch": 0.034457556855042815,
+    "StateException|mutating_non_idempotent|StateRollback": 0.06650544278131043,
+    "StateException|read_only|DeterministicASTFix": 0.04129297700525729,
+    "StateException|read_only|FrontierReprompt": 0.0031939184184069567,
+    "StateException|read_only|LocalSLMPatch": 0.034457556855042815,
+    "StateException|read_only|StateRollback": 0.035405453904721496,
+    "Syntax|mutating_idempotent|DeterministicASTFix": 0.44532706949443035,
+    "Syntax|mutating_idempotent|FrontierReprompt": 0.14844319904695644,
+    "Syntax|mutating_idempotent|LocalSLMPatch": 0.44988653901926234,
+    "Syntax|mutating_idempotent|StateRollback": 1.0,
+    "Syntax|mutating_non_idempotent|DeterministicASTFix": 0.44532706949443035,
+    "Syntax|mutating_non_idempotent|FrontierReprompt": 0.14844319904695644,
+    "Syntax|mutating_non_idempotent|LocalSLMPatch": 0.44988653901926234,
+    "Syntax|mutating_non_idempotent|StateRollback": 1.0,
+    "Syntax|read_only|DeterministicASTFix": 0.44532706949443035,
+    "Syntax|read_only|FrontierReprompt": 0.004880036761411614,
+    "Syntax|read_only|LocalSLMPatch": 0.44988653901926234,
+    "Syntax|read_only|StateRollback": 1.0,
+    "Timeout|mutating_idempotent|DeterministicASTFix": 0.04509985004648709,
+    "Timeout|mutating_idempotent|FrontierReprompt": 0.3389790968566597,
+    "Timeout|mutating_idempotent|LocalSLMPatch": 0.031162241408680957,
+    "Timeout|mutating_idempotent|StateRollback": 0.06730468609270468,
+    "Timeout|mutating_non_idempotent|DeterministicASTFix": 0.04509985004648709,
+    "Timeout|mutating_non_idempotent|FrontierReprompt": 0.3389790968566597,
+    "Timeout|mutating_non_idempotent|LocalSLMPatch": 0.031162241408680957,
+    "Timeout|mutating_non_idempotent|StateRollback": 0.06730468609270468,
+    "Timeout|read_only|DeterministicASTFix": 0.04509985004648709,
+    "Timeout|read_only|FrontierReprompt": 0.3389790968566597,
+    "Timeout|read_only|LocalSLMPatch": 0.031162241408680957,
+    "Timeout|read_only|StateRollback": 0.03483779601025794,
+    "ValueType|mutating_idempotent|DeterministicASTFix": 1.0,
+    "ValueType|mutating_idempotent|FrontierReprompt": 0.21981645777795186,
+    "ValueType|mutating_idempotent|LocalSLMPatch": 0.019196118816227736,
+    "ValueType|mutating_idempotent|StateRollback": 1.0,
+    "ValueType|mutating_non_idempotent|DeterministicASTFix": 1.0,
+    "ValueType|mutating_non_idempotent|FrontierReprompt": 0.21981645777795186,
+    "ValueType|mutating_non_idempotent|LocalSLMPatch": 0.019196118816227736,
+    "ValueType|mutating_non_idempotent|StateRollback": 1.0,
+    "ValueType|read_only|DeterministicASTFix": 1.0,
+    "ValueType|read_only|FrontierReprompt": 0.010716955540815198,
+    "ValueType|read_only|LocalSLMPatch": 0.019196118816227736,
+    "ValueType|read_only|StateRollback": 1.0
+  },
+  "task_clustered_coverage_and_fallback_by_signature": {
+    "authorization_mismatch": {
+      "unique_tasks": 23,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 136,
+      "stratum_fallback_rate": 0.5964912280701754
+    },
+    "missing_entity_fk": {
+      "unique_tasks": 23,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 136,
+      "stratum_fallback_rate": 0.5862068965517241
+    },
+    "numeric_bound_violation": {
+      "unique_tasks": 7,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 36,
+      "stratum_fallback_rate": 0.9
+    },
+    "probable_destructive_truncation": {
+      "unique_tasks": 23,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 144,
+      "stratum_fallback_rate": 0.6101694915254238
+    },
+    "recoverable_syntax": {
+      "unique_tasks": 23,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 288,
+      "stratum_fallback_rate": 0.6101694915254238
+    },
+    "state_http_transient": {
+      "unique_tasks": 17,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 84,
+      "stratum_fallback_rate": 0.6
+    },
+    "state_partial_write": {
+      "unique_tasks": 23,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 136,
+      "stratum_fallback_rate": 0.5666666666666667
+    },
+    "state_transition_violation": {
+      "unique_tasks": 12,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 40,
+      "stratum_fallback_rate": 0.625
+    },
+    "timeout_deadline": {
+      "unique_tasks": 23,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 144,
+      "stratum_fallback_rate": 0.6
+    },
+    "type_currency_or_float": {
+      "unique_tasks": 23,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 144,
+      "stratum_fallback_rate": 0.5901639344262295
+    },
+    "type_string_or_int": {
+      "unique_tasks": 12,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 40,
+      "stratum_fallback_rate": 0.7142857142857143
+    },
+    "unknown_or_ambiguous": {
+      "unique_tasks": 2,
+      "task_all_turns_covered_rate": 1.0,
+      "turn_level_covered_rate": 1.0,
+      "stratum_fallback_records": 16,
+      "stratum_fallback_rate": 1.0
+    }
+  },
+  "conformal_empty_set_fallback_count": 0,
+  "conformal_val_episodes": 552,
+  "conformal_empty_set_fallback_rate": 0.0,
+  "dual_diagnostics": {
+    "300": {
+      "mu_rel_star": 3.3975868564677563,
+      "mu_lat_star": 2.6020643064445372,
+      "converged": false,
+      "iterations": 1000,
+      "max_iters": 1000,
+      "lr_init": 0.45,
+      "tol": 0.0001,
+      "stop_reason": "max_iters_reached",
+      "last_delta": 0.002920294673999013,
+      "final_reliability": 0.8079710144927537,
+      "final_slo_breach_rate": 0.12318840579710146,
+      "target_tau": 0.9,
+      "target_max_breach": 0.01,
+      "primal_feasible": false
+    },
+    "500": {
+      "mu_rel_star": 2.0597247109574743,
+      "mu_lat_star": 1.247762657306777,
+      "converged": false,
+      "iterations": 1000,
+      "max_iters": 1000,
+      "lr_init": 0.45,
+      "tol": 0.0001,
+      "stop_reason": "max_iters_reached",
+      "last_delta": 0.0016313228016477943,
+      "final_reliability": 0.8405797101449275,
+      "final_slo_breach_rate": 0.06521739130434782,
+      "target_tau": 0.9,
+      "target_max_breach": 0.01,
+      "primal_feasible": false
+    },
+    "2000": {
+      "mu_rel_star": 0.8989261398630333,
+      "mu_lat_star": 0.0,
+      "converged": true,
+      "iterations": 522,
+      "max_iters": 1000,
+      "lr_init": 0.45,
+      "tol": 0.0001,
+      "stop_reason": "delta_lt_tol",
+      "last_delta": 9.990706848017616e-05,
+      "final_reliability": 0.894927536231884,
+      "final_slo_breach_rate": 0.0,
+      "target_tau": 0.9,
+      "target_max_breach": 0.01,
+      "primal_feasible": false
+    }
+  },
+  "dual_diagnostics_dcal_only": {
+    "300": {
+      "mu_rel_star": 3.4618957464175,
+      "mu_lat_star": 2.6431143983346352,
+      "converged": false,
+      "iterations": 1000,
+      "max_iters": 1000,
+      "lr_init": 0.45,
+      "tol": 0.0001,
+      "stop_reason": "max_iters_reached",
+      "last_delta": 0.0030749712986808397,
+      "final_reliability": 0.7898550724637681,
+      "final_slo_breach_rate": 0.11594202898550725,
+      "target_tau": 0.9,
+      "target_max_breach": 0.01,
+      "primal_feasible": false
+    },
+    "500": {
+      "mu_rel_star": 2.23489460212226,
+      "mu_lat_star": 1.0061301433791336,
+      "converged": false,
+      "iterations": 1000,
+      "max_iters": 1000,
+      "lr_init": 0.45,
+      "tol": 0.0001,
+      "stop_reason": "max_iters_reached",
+      "last_delta": 0.00157976392675363,
+      "final_reliability": 0.8369565217391305,
+      "final_slo_breach_rate": 0.057971014492753624,
+      "target_tau": 0.9,
+      "target_max_breach": 0.01,
+      "primal_feasible": false
+    },
+    "2000": {
+      "mu_rel_star": 1.2722581232410448,
+      "mu_lat_star": 0.0,
+      "converged": true,
+      "iterations": 931,
+      "max_iters": 1000,
+      "lr_init": 0.45,
+      "tol": 0.0001,
+      "stop_reason": "delta_lt_tol",
+      "last_delta": 7.480947843596653e-05,
+      "final_reliability": 0.894927536231884,
+      "final_slo_breach_rate": 0.0,
+      "target_tau": 0.9,
+      "target_max_breach": 0.01,
+      "primal_feasible": false
+    }
+  },
+  "frozen_bundles": {
+    "300": {
+      "filename": "governor_frozen_v23_300ms.json",
+      "mu_rel_star": 3.3975868564677563,
+      "mu_lat_star": 2.6020643064445372,
+      "sha256": "fd2f5f392851f57e9241e4205b90638c3ae504747831a5a355779f4bfc9c3bcc"
+    },
+    "500": {
+      "filename": "governor_frozen_v23_500ms.json",
+      "mu_rel_star": 2.0597247109574743,
+      "mu_lat_star": 1.247762657306777,
+      "sha256": "e691beb5eeff00709969aebb8855bd2df4ebe5096025c76c297b0a9786296000"
+    },
+    "2000": {
+      "filename": "governor_frozen_v23_2000ms.json",
+      "mu_rel_star": 0.8989261398630333,
+      "mu_lat_star": 0.0,
+      "sha256": "e264925cebd9bee268e7c24d61eac1346aa31648cb358dc4b7510147afbf3846"
+    }
+  },
+  "frozen_bundles_dcal_only": {
+    "300": {
+      "filename": "governor_frozen_v23_dcal_only_300ms.json",
+      "mu_rel_star": 3.4618957464175,
+      "mu_lat_star": 2.6431143983346352,
+      "sha256": "acc9031c1de57e794fda917be96aecb3ace4c8c7d1d4366a84fb2ca3d6f1d6e4"
+    },
+    "500": {
+      "filename": "governor_frozen_v23_dcal_only_500ms.json",
+      "mu_rel_star": 2.23489460212226,
+      "mu_lat_star": 1.0061301433791336,
+      "sha256": "823450e05bfe4b1d5ed9a78f10392a18534f6fa27f9794e9097580adcb8e7a1d"
+    },
+    "2000": {
+      "filename": "governor_frozen_v23_dcal_only_2000ms.json",
+      "mu_rel_star": 1.2722581232410448,
+      "mu_lat_star": 0.0,
+      "sha256": "55dfbeb5a25b3670fcac9e452d6af7ac5cfb7e9e293850600fb01ce8cf0e7a54"
+    }
+  },
+  "bridge_conformal_empty_set_fallback_count": 0
+}

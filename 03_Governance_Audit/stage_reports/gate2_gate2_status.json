@@ -1,0 +1,33 @@
+{
+  "gate_id": "Gate_2",
+  "gate2_passed": true,
+  "max_closure_error_ms": 1.1368683772161603e-13,
+  "stage4_catch_rate": 1.0,
+  "cold_start_tags_complete": true,
+  "latency_summary": {
+    "all_traffic": {
+      "count": 9,
+      "p50_ms": 5.318548,
+      "p95_ms": 650.359225,
+      "p99_ms": 650.3739658000001,
+      "mean_ms": 290.39813055555555,
+      "max_closure_error_ms": 1.1368683772161603e-13
+    },
+    "warm_only": {
+      "count": 8,
+      "p50_ms": 326.7457455,
+      "p95_ms": 650.36152825,
+      "p99_ms": 650.37442645,
+      "mean_ms": 326.033078375,
+      "max_closure_error_ms": 1.1368683772161603e-13
+    },
+    "cold_only": {
+      "count": 1,
+      "p50_ms": 5.318548,
+      "p95_ms": 5.318548,
+      "p99_ms": 5.318548,
+      "mean_ms": 5.318548,
+      "max_closure_error_ms": 0.0
+    }
+  }
+}

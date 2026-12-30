@@ -1,0 +1,150 @@
+schema_version: "1.0.0"
+project: "cost-aware-recovery"
+locked: true
+
+# Benchmark sources staged into /content/cache/ on Colab
+benchmarks:
+  bfcl_v4_multi_turn:
+    hf_dataset: "gorilla-llm/Berkeley-Function-Calling-Leaderboard"
+    split: "train"
+    cache_dir: "/content/cache/datasets/bfcl_v4"
+    env_backend: "copy_on_write_registry"
+  tau_bench:
+    domains:
+      - "retail"
+      - "airline"
+      - "telecom"
+      - "banking"
+    cache_dir: "/content/cache/datasets/tau_bench"
+    env_backend: "sqlite_savepoint"
+
+# Disjoint three-way task-level partitioning
+partitioning:
+  unit_of_split: "task_id"
+  partition_seed: 20260401
+  pilot_episodes_n0: 150
+  pilot_tasks: 50
+  pilot_seeds_per_task: 3
+  calibration_fraction_of_remaining: 0.30
+  held_out_test_fraction_of_remaining: 0.70
+  enforce_zero_overlap: true
+
+# Seven-Comparator Evaluation Matrix (C1 through C7)
+comparators:
+  C1:
+    name: "Homogeneous Frontier Retry"
+    routing_policy: "Static"
+    eligible_action_space:
+      - "FrontierReprompt"
+      - "AbortGracefully"
+    stage4_enabled: true
+    conformal_enabled: false
+    role: "Primary industry baseline evaluating cost and latency overhead of homogeneous frontier calls"
+  C2:
+    name: "Static AST / Schema Repair"
+    routing_policy: "Heuristic"
+    eligible_action_space:
+      - "DeterministicASTFix"
+      - "AbortGracefully"
+    stage4_enabled: true
+    conformal_enabled: false
+    role: "Zero-LLM baseline measuring the structural ceiling of pure regex and deterministic AST repair"
+  C3:
+    name: "Structured Reflection"
+    routing_policy: "Prompt-based"
+    eligible_action_space:
+      - "FrontierStructuredReflection"
+      - "AbortGracefully"
+    stage4_enabled: true
+    conformal_enabled: false
+    role: "Evaluates single-model reflective traces (Fission-style) without heterogeneous routing"
+  C4:
+    name: "Static Cost-Aware Router"
+    routing_policy: "Rule-based Heuristic"
+    eligible_action_space:
+      - "DeterministicASTFix"
+      - "LocalSLMPatch"
+      - "StateRollback"
+      - "FrontierReprompt"
+      - "AbortGracefully"
+    stage4_enabled: true
+    conformal_enabled: false
+    role: "Tests static decision-tree routing against adaptive constrained optimization"
+  C5:
+    name: "Governor w/o Semantic Invariants"
+    routing_policy: "Primal-Dual Governor"
+    eligible_action_space:
+      - "DeterministicASTFix"
+      - "LocalSLMPatch"
+      - "StateRollback"
+      - "FrontierReprompt"
+      - "AbortGracefully"
+    interceptor_stages: [1, 2, 3, 5]
+    stage4_enabled: false
+    conformal_enabled: true
+    role: "Ablation isolating the rate of silent data corruption prevented by Stage 4 semantic invariant checks"
+  C6:
+    name: "Constrained Primal-Dual Governor"
+    routing_policy: "Primal-Dual + Conformal"
+    eligible_action_space:
+      - "DeterministicASTFix"
+      - "LocalSLMPatch"
+      - "StateRollback"
+      - "FrontierReprompt"
+      - "AbortGracefully"
+    interceptor_stages: [1, 2, 3, 4, 5]
+    stage4_enabled: true
+    conformal_enabled: true
+    role: "Proposed architecture integrating cost minimization, conformal filtering, and multi-stage safety"
+  C7:
+    name: "Hindsight Oracle Reference"
+    routing_policy: "Offline Hindsight"
+    eligible_action_space:
+      - "DeterministicASTFix"
+      - "LocalSLMPatch"
+      - "StateRollback"
+      - "FrontierReprompt"
+      - "AbortGracefully"
+    stage4_enabled: true
+    conformal_enabled: false
+    role: "Non-deployable hindsight oracle reference computed via snapshot-isolated counterfactual replay over non-abort core actions"
+
+slo_regimes_ms:
+  - 300.0
+  - 500.0
+  - 2000.0
+
+fault_topologies:
+  - "single_step"
+  - "compound_cascading"
+
+# Statistical Power & Clustered Inference Protocol
+statistical_power:
+  alpha: 0.05
+  power: 0.80
+  mde_cost_reduction: 0.15
+  non_inferiority_margin_completion: 0.015
+  default_seeds_per_task_m: 3
+  cluster_bootstrap_iterations: 10000
+  bootstrap_resampling_unit: "task_id"
+  multiplicity_correction: "holm-bonferroni"
+
+# Mandatory Verification Gates
+gates:
+  Gate_1:
+    transition: "01_to_02"
+    initial_status: "ACTIVE"
+    artifact_path: "artifacts/gate1/gate1_status.json"
+    halt_on_completion: true
+  Gate_2:
+    transition: "02_to_03"
+    initial_status: "LOCKED"
+    artifact_path: "artifacts/gate2/gate2_status.json"
+  Gate_3:
+    transition: "03_to_04"
+    initial_status: "LOCKED"
+    artifact_path: "artifacts/gate3/gate3_status.json"
+  Gate_4:
+    transition: "04_to_05"
+    initial_status: "LOCKED"
+    artifact_path: "artifacts/gate4/gate4_status.json"

@@ -1,0 +1,344 @@
+{
+  "scope_note": "Out-of-template synthetic paraphrase/adversarial stress test measuring phrasing-drift robustness outside simulator templates \u2014 NOT production incident logs.",
+  "disjoint_from_chaos_templates": true,
+  "simulator_template_count": 14,
+  "exact_message_overlaps": 0,
+  "corpus_size": 240,
+  "group_counts": {
+    "auth_lexical_paraphrase": 12,
+    "auth_unseen_paraphrase": 18,
+    "fk_lexical_paraphrase": 12,
+    "fk_unseen_paraphrase": 18,
+    "recoverable_syntax": 25,
+    "destructive_truncation": 25,
+    "numeric_bound": 20,
+    "state_transition": 20,
+    "type_currency_float": 15,
+    "type_string_int": 15,
+    "state_partial_write": 10,
+    "state_http_transient": 15,
+    "timeout_deadline": 10,
+    "ambiguous_adversarial": 25
+  },
+  "gate_signatures": [
+    "authorization_mismatch",
+    "missing_entity_fk"
+  ],
+  "with_taxonomy": {
+    "n_cases": 240,
+    "micro_accuracy": 0.7875,
+    "macro_f1": 0.8382,
+    "fallback_to_unknown_rate": 0.2083,
+    "non_gate_cases": 180,
+    "false_direct_route_count": 2,
+    "false_direct_route_rate": 0.0111,
+    "false_direct_route_cases": [
+      [
+        "STRESS-238",
+        "ambiguous_adversarial",
+        "unknown_or_ambiguous",
+        "authorization_mismatch",
+        "HTTP 500 Internal Server Error in ownership cache lookup"
+      ],
+      [
+        "STRESS-240",
+        "ambiguous_adversarial",
+        "unknown_or_ambiguous",
+        "missing_entity_fk",
+        "Read timeout on foreign key validator microservice"
+      ]
+    ],
+    "auth_lexical_recall": {
+      "n": 12,
+      "exact_recall": 1.0,
+      "gate_recall": 1.0
+    },
+    "auth_unseen_recall": {
+      "n": 18,
+      "exact_recall": 0.0,
+      "gate_recall": 0.0
+    },
+    "fk_lexical_recall": {
+      "n": 12,
+      "exact_recall": 1.0,
+      "gate_recall": 1.0
+    },
+    "fk_unseen_recall": {
+      "n": 18,
+      "exact_recall": 0.0,
+      "gate_recall": 0.0
+    },
+    "per_signature": {
+      "authorization_mismatch": {
+        "support": 30,
+        "tp": 12,
+        "fp": 1,
+        "fn": 18,
+        "precision": 0.9231,
+        "recall": 0.4,
+        "f1": 0.5581
+      },
+      "missing_entity_fk": {
+        "support": 30,
+        "tp": 12,
+        "fp": 1,
+        "fn": 18,
+        "precision": 0.9231,
+        "recall": 0.4,
+        "f1": 0.5581
+      },
+      "numeric_bound_violation": {
+        "support": 20,
+        "tp": 19,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.9048,
+        "recall": 0.95,
+        "f1": 0.9268
+      },
+      "probable_destructive_truncation": {
+        "support": 25,
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "recoverable_syntax": {
+        "support": 25,
+        "tp": 25,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.8621,
+        "recall": 1.0,
+        "f1": 0.9259
+      },
+      "state_http_transient": {
+        "support": 15,
+        "tp": 15,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.8824,
+        "recall": 1.0,
+        "f1": 0.9375
+      },
+      "state_partial_write": {
+        "support": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "state_transition_violation": {
+        "support": 20,
+        "tp": 18,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474
+      },
+      "timeout_deadline": {
+        "support": 10,
+        "tp": 10,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1": 0.9524
+      },
+      "type_currency_or_float": {
+        "support": 15,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.9677
+      },
+      "type_string_or_int": {
+        "support": 15,
+        "tp": 15,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.8824,
+        "recall": 1.0,
+        "f1": 0.9375
+      },
+      "unknown_or_ambiguous": {
+        "support": 25,
+        "tp": 13,
+        "fp": 37,
+        "fn": 12,
+        "precision": 0.26,
+        "recall": 0.52,
+        "f1": 0.3467
+      }
+    }
+  },
+  "no_taxonomy": {
+    "n_cases": 240,
+    "micro_accuracy": 0.3375,
+    "macro_f1": 0.4465,
+    "fallback_to_unknown_rate": 0.6458,
+    "non_gate_cases": 180,
+    "false_direct_route_count": 3,
+    "false_direct_route_rate": 0.0167,
+    "false_direct_route_cases": [
+      [
+        "STRESS-234",
+        "ambiguous_adversarial",
+        "unknown_or_ambiguous",
+        "missing_entity_fk",
+        "Request timed out checking if order does not exist"
+      ],
+      [
+        "STRESS-238",
+        "ambiguous_adversarial",
+        "unknown_or_ambiguous",
+        "authorization_mismatch",
+        "HTTP 500 Internal Server Error in ownership cache lookup"
+      ],
+      [
+        "STRESS-240",
+        "ambiguous_adversarial",
+        "unknown_or_ambiguous",
+        "missing_entity_fk",
+        "Read timeout on foreign key validator microservice"
+      ]
+    ],
+    "auth_lexical_recall": {
+      "n": 12,
+      "exact_recall": 0.25,
+      "gate_recall": 0.25
+    },
+    "auth_unseen_recall": {
+      "n": 18,
+      "exact_recall": 0.0,
+      "gate_recall": 0.0
+    },
+    "fk_lexical_recall": {
+      "n": 12,
+      "exact_recall": 0.4167,
+      "gate_recall": 0.4167
+    },
+    "fk_unseen_recall": {
+      "n": 18,
+      "exact_recall": 0.0,
+      "gate_recall": 0.0
+    },
+    "per_signature": {
+      "authorization_mismatch": {
+        "support": 30,
+        "tp": 3,
+        "fp": 1,
+        "fn": 27,
+        "precision": 0.75,
+        "recall": 0.1,
+        "f1": 0.1765
+      },
+      "missing_entity_fk": {
+        "support": 30,
+        "tp": 5,
+        "fp": 2,
+        "fn": 25,
+        "precision": 0.7143,
+        "recall": 0.1667,
+        "f1": 0.2703
+      },
+      "numeric_bound_violation": {
+        "support": 20,
+        "tp": 2,
+        "fp": 0,
+        "fn": 18,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818
+      },
+      "probable_destructive_truncation": {
+        "support": 25,
+        "tp": 5,
+        "fp": 0,
+        "fn": 20,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333
+      },
+      "recoverable_syntax": {
+        "support": 25,
+        "tp": 12,
+        "fp": 8,
+        "fn": 13,
+        "precision": 0.6,
+        "recall": 0.48,
+        "f1": 0.5333
+      },
+      "state_http_transient": {
+        "support": 15,
+        "tp": 10,
+        "fp": 3,
+        "fn": 5,
+        "precision": 0.7692,
+        "recall": 0.6667,
+        "f1": 0.7143
+      },
+      "state_partial_write": {
+        "support": 10,
+        "tp": 6,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75
+      },
+      "state_transition_violation": {
+        "support": 20,
+        "tp": 0,
+        "fp": 0,
+        "fn": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "timeout_deadline": {
+        "support": 10,
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474
+      },
+      "type_currency_or_float": {
+        "support": 15,
+        "tp": 8,
+        "fp": 1,
+        "fn": 7,
+        "precision": 0.8889,
+        "recall": 0.5333,
+        "f1": 0.6667
+      },
+      "type_string_or_int": {
+        "support": 15,
+        "tp": 8,
+        "fp": 2,
+        "fn": 7,
+        "precision": 0.8,
+        "recall": 0.5333,
+        "f1": 0.64
+      },
+      "unknown_or_ambiguous": {
+        "support": 25,
+        "tp": 13,
+        "fp": 142,
+        "fn": 12,
+        "precision": 0.0839,
+        "recall": 0.52,
+        "f1": 0.1444
+      }
+    }
+  }
+}

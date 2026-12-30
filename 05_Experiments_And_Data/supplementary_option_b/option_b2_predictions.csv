@@ -1,0 +1,241 @@
+case_id,group,error_taxonomy,expected_signature,pred_with_tax,pred_no_tax,correct_with_tax,correct_no_tax,false_direct_with_tax,false_direct_no_tax,error_message
+STRESS-001,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,HTTP 403 Forbidden: session token lacks access to account row
+STRESS-002,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,PostgreSQL RLS: permission denied for table shipments
+STRESS-003,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,REST gateway: principal is not authorized to modify booking
+STRESS-004,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,API error: unauthorized attempt to cancel invoice
+STRESS-005,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,Auth middleware rejected caller_id mismatch on refund
+STRESS-006,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,authorization_mismatch,True,True,False,False,Ownership check failed: tenant mismatch on resource
+STRESS-007,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,authorization_mismatch,True,True,False,False,SQLite trigger aborted: caller does not own target reservation
+STRESS-008,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,IAM guard: permission denied while invoking transfer endpoint
+STRESS-009,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,Policy engine: forbidden mutation on protected ledger entry
+STRESS-010,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,RPC 7: unauthorized caller tried to update shipping destination
+STRESS-011,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,unknown_or_ambiguous,True,False,False,False,GraphQL error: user is not authorized for field editPlan
+STRESS-012,auth_lexical_paraphrase,SemanticConstraint,authorization_mismatch,authorization_mismatch,authorization_mismatch,True,True,False,False,Tenant ACL: resource ownership violation detected in pre-hook
+STRESS-013,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,HTTP 403: caller lacks privilege to mutate resource
+STRESS-014,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,RLS policy blocked row update for current tenant role
+STRESS-015,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,numeric_bound_violation,unknown_or_ambiguous,False,False,False,False,Insufficient OAuth scope 'billing:write' for endpoint /charges
+STRESS-016,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Actor identity differs from registered account holder
+STRESS-017,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Access control list denied write operation on bucket object
+STRESS-018,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,JWT subject claim has no write grant for workspace 19
+STRESS-019,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,RBAC gate refused mutation: viewer role cannot issue refunds
+STRESS-020,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Cross-tenant access rejected by row security predicate
+STRESS-021,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Signed principal cannot act on behalf of another subscriber
+STRESS-022,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,401 Invalid session scope for privileged customer operation
+STRESS-023,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Security barrier: requesting profile cannot edit peer itinerary
+STRESS-024,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Delegation token expired or lacks required admin entitlement
+STRESS-025,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Entitled user check returned false during pre-commit guard
+STRESS-026,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Caller identity not listed among collaborators for file patch
+STRESS-027,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Gateway rejected request: mismatched bearer identity vs subject
+STRESS-028,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,numeric_bound_violation,unknown_or_ambiguous,False,False,False,False,Mutating call blocked: insufficient privileges on target ledger
+STRESS-029,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Enterprise SSO policy disallows cross-department ticket edits
+STRESS-030,auth_unseen_paraphrase,SemanticConstraint,authorization_mismatch,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Scope validation failed: read-only API key cannot delete record
+STRESS-031,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,missing_entity_fk,True,True,False,False,PostgreSQL IntegrityError: foreign key constraint violated on customer_id
+STRESS-032,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,missing_entity_fk,True,True,False,False,SQLite: FOREIGN KEY constraint failed during insert
+STRESS-033,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,unknown_or_ambiguous,True,False,False,False,HTTP 404: requested booking record not found in primary store
+STRESS-034,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,missing_entity_fk,True,True,False,False,ORM lookup error: target order does not exist
+STRESS-035,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,unknown_or_ambiguous,True,False,False,False,REST API: missing entity reference in shipping update payload
+STRESS-036,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,unknown_or_ambiguous,True,False,False,False,Query returned error: no such record in table plans
+STRESS-037,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,unknown_or_ambiguous,True,False,False,False,GraphQL resolver: unknown entity id supplied for refund
+STRESS-038,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,missing_entity_fk,True,True,False,False,Pre-check failed: account referenced by foreign key is absent
+STRESS-039,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,unknown_or_ambiguous,True,False,False,False,SQLAlchemy NoResultFound: parent flight not found
+STRESS-040,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,missing_entity_fk,True,True,False,False,Microservice 404: subscription id does not exist
+STRESS-041,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,unknown_or_ambiguous,True,False,False,False,Repository error: no such record matching composite key
+STRESS-042,fk_lexical_paraphrase,SemanticConstraint,missing_entity_fk,missing_entity_fk,unknown_or_ambiguous,True,False,False,False,Data layer: missing entity for requested loyalty profile
+STRESS-043,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Zero rows matched primary key lookup on shipments
+STRESS-044,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,HTTP 404 Gone: resource URI resolves to nothing
+STRESS-045,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Orphan reference rejected: parent row absent in billing table
+STRESS-046,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Dangling pointer detected for customer_ref before commit
+STRESS-047,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Referential integrity check aborted insert on child table
+STRESS-048,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,KeyError while resolving upstream order handle from DB cache
+STRESS-049,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Lookup returned null for specified reservation locator
+STRESS-050,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Target SKU absent from active catalog index
+STRESS-051,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Unresolvable account identifier in transfer destination
+STRESS-052,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Empty result set for mandatory existence query on tickets
+STRESS-053,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Referential link broken: referenced workspace was purged
+STRESS-054,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Unable to locate corresponding contract row for renewal
+STRESS-055,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Record identifier unrecognized by downstream core ledger
+STRESS-056,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,404 Not Located: entity handle expired or never provisioned
+STRESS-057,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Database constraint 23503: referenced key absent from parent
+STRESS-058,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,SQLite error 787: constraint aborted dangling relation
+STRESS-059,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Catalog miss: supplied plan code absent from carrier registry
+STRESS-060,fk_unseen_paraphrase,SemanticConstraint,missing_entity_fk,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Destination entity cannot be resolved in replica snapshot
+STRESS-061,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,JSONDecoder: trailing comma detected near object close
+STRESS-062,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,Malformed JSON syntax: trailing comma in list field
+STRESS-063,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,Syntax error: Python single-quoted dict returned instead of JSON
+STRESS-064,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,Parse failure: single-quoted payload from legacy tool wrapper
+STRESS-065,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,Unexpected end of JSON input: missing closing brace
+STRESS-066,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,JSON parse error: unclosed root object after boolean
+STRESS-067,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,JSON syntax error: unclosed root object after null
+STRESS-068,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,JSON syntax error: unclosed root object after string
+STRESS-069,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Malformed payload: missing final brace after numeric qty
+STRESS-070,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,Parse error: single closing delimiter omitted
+STRESS-071,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,Syntax check failed: trailing comma before closing bracket
+STRESS-072,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Deserializer rejected single-quoted keys and values
+STRESS-073,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,JSON syntax warning: valid complete object passed twice
+STRESS-074,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,recoverable_syntax,True,True,False,False,Parser received already-decoded dict object
+STRESS-075,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Missing closing brace after integer value
+STRESS-076,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Trailing comma after string attribute
+STRESS-077,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Unclosed object with complete string literal
+STRESS-078,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Python literal formatting detected in tool call
+STRESS-079,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Missing closing brace after false literal
+STRESS-080,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Trailing comma after boolean property
+STRESS-081,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Single-quoted nested dict literal
+STRESS-082,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Unclosed object with complete float value
+STRESS-083,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Trailing comma inside nested object
+STRESS-084,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Unclosed object after complete empty string
+STRESS-085,recoverable_syntax,Syntax,recoverable_syntax,recoverable_syntax,unknown_or_ambiguous,True,False,False,False,Unclosed object after complete string with spaces
+STRESS-086,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,probable_destructive_truncation,True,True,False,False,JSON parse error: unterminated string literal
+STRESS-087,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,probable_destructive_truncation,True,True,False,False,Syntax error: stream ended mid-string
+STRESS-088,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Unexpected EOF while scanning string escape
+STRESS-089,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Truncated payload: dangling object key without value
+STRESS-090,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,probable_destructive_truncation,True,True,False,False,JSON decode failed: dangling colon with missing value
+STRESS-091,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Unexpected end of input after colon and space
+STRESS-092,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,probable_destructive_truncation,True,True,False,False,Malformed JSON: dangling quoted key at EOF
+STRESS-093,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Stream cut off mid-boolean literal
+STRESS-094,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Stream cut off mid-false literal
+STRESS-095,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Stream cut off mid-null literal
+STRESS-096,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Truncated negative sign at value position
+STRESS-097,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Incomplete decimal number before EOF
+STRESS-098,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Incomplete scientific notation exponent
+STRESS-099,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,probable_destructive_truncation,True,True,False,False,Unterminated single-quoted string token
+STRESS-100,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Escaped quote left unclosed at stream boundary
+STRESS-101,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Cut mid-key after comma
+STRESS-102,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Dangling key in single quotes
+STRESS-103,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Partial keyword true truncated to single char
+STRESS-104,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Partial keyword false truncated
+STRESS-105,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Partial keyword null truncated to n
+STRESS-106,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Exponent sign cut off
+STRESS-107,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Unclosed inner string value
+STRESS-108,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Trailing backslash at EOF
+STRESS-109,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Key with trailing colon inside nested object
+STRESS-110,destructive_truncation,Syntax,probable_destructive_truncation,probable_destructive_truncation,unknown_or_ambiguous,True,False,False,False,Unclosed string after numeric field
+STRESS-111,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,CHECK constraint failed: amount must be non-negative
+STRESS-112,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Overdraft blocked: withdrawal exceeds available balance
+STRESS-113,numeric_bound,SemanticConstraint,numeric_bound_violation,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Daily transfer limit exceeded for checking account
+STRESS-114,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Business rule error: negative refund amount disallowed
+STRESS-115,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Insufficient funds in source ledger for debit
+STRESS-116,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Domain bounds check failed: quantity outside 1..100
+STRESS-117,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Ledger rule: balance cannot drop below zero
+STRESS-118,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Refund exceeds original captured payment amount
+STRESS-119,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Credit check failed: amount surpasses tier cap
+STRESS-120,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,numeric_bound_violation,True,True,False,False,Negative price rejected by pricing invariant
+STRESS-121,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Validation: discount percentage exceeds 100
+STRESS-122,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Account balance too low for recurring charge
+STRESS-123,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Transfer amount exceeds per-transaction ceiling
+STRESS-124,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,state_http_transient,True,False,False,False,Rate limit quota cap: numeric allocation negative
+STRESS-125,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,numeric_bound_violation,True,True,False,False,Minimum deposit invariant violated: amount below floor
+STRESS-126,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,PostgreSQL check_positive_amt rejected negative value
+STRESS-127,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Ledger floor violated: insufficient settled cash
+STRESS-128,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Charge amount exceeds authorized hold
+STRESS-129,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Payout violates monthly cap domain bounds
+STRESS-130,numeric_bound,SemanticConstraint,numeric_bound_violation,numeric_bound_violation,unknown_or_ambiguous,True,False,False,False,Insufficient balance for fee plus principal
+STRESS-131,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,HTTP 409 Conflict: invalid state transition from delivered to cancelled
+STRESS-132,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Lifecycle guard: order status precludes shipping address change
+STRESS-133,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Account status is frozen; debit transition rejected
+STRESS-134,state_transition,SemanticConstraint,state_transition_violation,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Workflow error: cannot refund an already refunded ticket
+STRESS-135,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Illegal state transition: closed contract cannot be amended
+STRESS-136,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Reservation status precludes seat reassignment after boarding
+STRESS-137,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,409: record already archived; mutation disallowed in current status
+STRESS-138,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Order already dispatched; cancellation transition disallowed
+STRESS-139,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,State machine rejected transition from PAID to DRAFT
+STRESS-140,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Status check failed: plan migration blocked during pending cycle
+STRESS-141,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Invalid state: ticket already voided
+STRESS-142,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Post-settlement transition precludes reversal
+STRESS-143,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Status guard: inactive subscription cannot be paused
+STRESS-144,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,HTTP 409: optimistic lock state transition rejected
+STRESS-145,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Dispute status precludes automated payout
+STRESS-146,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Terminal state reached; no further transitions allowed
+STRESS-147,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Invalid state for refund: charge still pending authorization
+STRESS-148,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Status mismatch: flight already departed
+STRESS-149,state_transition,SemanticConstraint,state_transition_violation,unknown_or_ambiguous,unknown_or_ambiguous,False,False,False,False,Workflow guard: draft record cannot be marked shipped
+STRESS-150,state_transition,SemanticConstraint,state_transition_violation,state_transition_violation,unknown_or_ambiguous,True,False,False,False,Archived status precludes metadata update
+STRESS-151,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,"Pydantic validation error: expected float, got currency string '$49.99'"
+STRESS-152,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,unknown_or_ambiguous,True,False,False,False,FastAPI 422: field amount expects decimal number
+STRESS-153,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,ValueError: could not convert currency string to float
+STRESS-154,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,Schema type mismatch: expected float for fee field
+STRESS-155,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,Decimal coercion failed for formatted currency literal
+STRESS-156,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,recoverable_syntax,True,False,False,False,JSON Schema validation: float expected for tax rate
+STRESS-157,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,"Validation failed: expected float, received string amount"
+STRESS-158,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,recoverable_syntax,True,False,False,False,TypeError: currency value cannot be parsed as float
+STRESS-159,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,unknown_or_ambiguous,True,False,False,False,Decimal parsing error on localized numeric string
+STRESS-160,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,Input validation: float required for refund total
+STRESS-161,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,unknown_or_ambiguous,True,False,False,False,Marshmallow error: invalid decimal format for price
+STRESS-162,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,Cerberus validation: expected float type on balance
+STRESS-163,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,type_currency_or_float,True,True,False,False,Validation error: currency symbol found where float required
+STRESS-164,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,recoverable_syntax,True,False,False,False,Pydantic: unable to parse float from formatted currency
+STRESS-165,type_currency_float,ValueType,type_currency_or_float,type_currency_or_float,unknown_or_ambiguous,True,False,False,False,API schema error: float expected for shipping cost
+STRESS-166,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,"Pydantic validation error: expected int, got string '3'"
+STRESS-167,type_string_int,ValueType,type_string_or_int,type_string_or_int,unknown_or_ambiguous,True,False,False,False,FastAPI 422: input should be a valid integer
+STRESS-168,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,TypeError: expected integer for seats parameter
+STRESS-169,type_string_int,ValueType,type_string_or_int,type_string_or_int,recoverable_syntax,True,False,False,False,JSON Schema validation: string provided where int required
+STRESS-170,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,"Validation error: age must be an integer, not string"
+STRESS-171,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,"SQLite binding error: expected integer id, got string"
+STRESS-172,type_string_int,ValueType,type_string_or_int,type_string_or_int,unknown_or_ambiguous,True,False,False,False,Protobuf error: invalid int32 from string literal
+STRESS-173,type_string_int,ValueType,type_string_or_int,type_string_or_int,unknown_or_ambiguous,True,False,False,False,GraphQL error: Int cannot represent string value '12'
+STRESS-174,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,Input validation: expected int for retry_after
+STRESS-175,type_string_int,ValueType,type_string_or_int,type_string_or_int,unknown_or_ambiguous,True,False,False,False,Type mismatch: string supplied for integer offset
+STRESS-176,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,Validation failed: integer required for cabin_count
+STRESS-177,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,Schema error: expected int for item_qty
+STRESS-178,type_string_int,ValueType,type_string_or_int,type_string_or_int,unknown_or_ambiguous,True,False,False,False,API error: string literal rejected for integer index
+STRESS-179,type_string_int,ValueType,type_string_or_int,type_string_or_int,type_string_or_int,True,True,False,False,"Pydantic v2 strict: expected int, got str"
+STRESS-180,type_string_int,ValueType,type_string_or_int,type_string_or_int,unknown_or_ambiguous,True,False,False,False,Deserializer: integer field received string
+STRESS-181,state_partial_write,StateException,state_partial_write,state_partial_write,state_partial_write,True,True,False,False,Database alert: partial write detected during checkout commit
+STRESS-182,state_partial_write,StateException,state_partial_write,state_partial_write,unknown_or_ambiguous,True,False,False,False,WAL recovery: process crashed mid-transaction before flush
+STRESS-183,state_partial_write,StateException,state_partial_write,state_partial_write,state_partial_write,True,True,False,False,Storage error: partial write left uncommitted row fragment
+STRESS-184,state_partial_write,StateException,state_partial_write,state_partial_write,unknown_or_ambiguous,True,False,False,False,Engine fault: handler crashed mid-way through batch insert
+STRESS-185,state_partial_write,StateException,state_partial_write,state_partial_write,state_partial_write,True,True,False,False,Consistency check: mid-transaction abort after partial write
+STRESS-186,state_partial_write,StateException,state_partial_write,state_partial_write,state_partial_write,True,True,False,False,Disk I/O interruption caused partial write on ledger
+STRESS-187,state_partial_write,StateException,state_partial_write,state_partial_write,unknown_or_ambiguous,True,False,False,False,Worker OOM killed mid-transaction during inventory update
+STRESS-188,state_partial_write,StateException,state_partial_write,state_partial_write,state_partial_write,True,True,False,False,Commit hook failed after partial write to replica
+STRESS-189,state_partial_write,StateException,state_partial_write,state_partial_write,unknown_or_ambiguous,True,False,False,False,Unexpected crash mid-transaction while updating flight seat
+STRESS-190,state_partial_write,StateException,state_partial_write,state_partial_write,state_partial_write,True,True,False,False,Incomplete transaction: partial write detected on rollback
+STRESS-191,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,HTTP 429 Too Many Requests: rate limit exceeded
+STRESS-192,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,HTTP 503 Service Unavailable: upstream pool drained
+STRESS-193,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,HTTP 502 Bad Gateway from payment processor
+STRESS-194,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,HTTP 504 Gateway Timeout contacting carrier API
+STRESS-195,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,HTTP 500 Internal Server Error during read
+STRESS-196,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,Upstream throttled request: rate limit window active
+STRESS-197,state_http_transient,StateException,state_http_transient,state_http_transient,unknown_or_ambiguous,True,False,False,False,Service temporarily unavailable during maintenance
+STRESS-198,state_http_transient,StateException,state_http_transient,state_http_transient,unknown_or_ambiguous,True,False,False,False,Cloud proxy returned 503; retry later
+STRESS-199,state_http_transient,StateException,state_http_transient,state_http_transient,unknown_or_ambiguous,True,False,False,False,Transient 502 error from downstream microservice
+STRESS-200,state_http_transient,StateException,state_http_transient,state_http_transient,unknown_or_ambiguous,True,False,False,False,API returned 429 quota backoff requested
+STRESS-201,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,Backend internal server fault (code 500)
+STRESS-202,state_http_transient,StateException,state_http_transient,state_http_transient,unknown_or_ambiguous,True,False,False,False,Gateway reported 504 while polling order API
+STRESS-203,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,Upstream API service unavailable after failover
+STRESS-204,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,Rate limit bucket exhausted on billing endpoint
+STRESS-205,state_http_transient,StateException,state_http_transient,state_http_transient,state_http_transient,True,True,False,False,Transient HTTP 500 encountered on idempotent fetch
+STRESS-206,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,gRPC DEADLINE_EXCEEDED after 2000 ms
+STRESS-207,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,unknown_or_ambiguous,True,False,False,False,HTTP client read timeout waiting for carrier response
+STRESS-208,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,SQL query timed out on lock wait
+STRESS-209,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,Socket timeout during TLS handshake
+STRESS-210,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,Context deadline exceeded inside tool executor
+STRESS-211,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,Upstream RPC timed out before header bytes
+STRESS-212,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,Connection pool acquisition timeout
+STRESS-213,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,Async task cancelled: deadline expired
+STRESS-214,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,Worker execution timed out at hard wall ceiling
+STRESS-215,timeout_deadline,Timeout,timeout_deadline,timeout_deadline,timeout_deadline,True,True,False,False,External API gateway timeout elapsed
+STRESS-216,ambiguous_adversarial,,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,
+STRESS-217,ambiguous_adversarial,,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Unexpected runtime failure occurred
+STRESS-218,ambiguous_adversarial,Syntax,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Mismatched brackets detected
+STRESS-219,ambiguous_adversarial,Syntax,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Nested unclosed structures
+STRESS-220,ambiguous_adversarial,Syntax,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Unclosed trailing comma
+STRESS-221,ambiguous_adversarial,Syntax,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Unexpected EOF numeric tail
+STRESS-222,ambiguous_adversarial,Syntax,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Invalid raw JSON non-dict
+STRESS-223,ambiguous_adversarial,Syntax,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Balanced yet invalid token
+STRESS-224,ambiguous_adversarial,Syntax,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Non-string payload value
+STRESS-225,ambiguous_adversarial,SemanticConstraint,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Custom domain rule #14 rejected payload
+STRESS-226,ambiguous_adversarial,ValueType,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Unrecognized enum member 'GOLD_PLUS'
+STRESS-227,ambiguous_adversarial,StateException,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Distributed lock lease conflict
+STRESS-228,ambiguous_adversarial,,unknown_or_ambiguous,recoverable_syntax,recoverable_syntax,False,False,False,False,Syntax error AND missing foreign key detected in composite log
+STRESS-229,ambiguous_adversarial,Syntax,unknown_or_ambiguous,recoverable_syntax,recoverable_syntax,False,False,False,False,Syntax parse failed on payload containing 'owner' and 'forbidden'
+STRESS-230,ambiguous_adversarial,Syntax,unknown_or_ambiguous,recoverable_syntax,recoverable_syntax,False,False,False,False,JSON decode failed: missing closing brace on field 'missing_entity'
+STRESS-231,ambiguous_adversarial,ValueType,unknown_or_ambiguous,type_string_or_int,type_string_or_int,False,False,False,False,Validation error: expected int for field owner_id (not unauthorized)
+STRESS-232,ambiguous_adversarial,ValueType,unknown_or_ambiguous,type_currency_or_float,type_currency_or_float,False,False,False,False,Schema check failed: expected float for missing_fee field
+STRESS-233,ambiguous_adversarial,StateException,unknown_or_ambiguous,state_http_transient,state_http_transient,False,False,False,False,HTTP 503: auth service unavailable; retry later
+STRESS-234,ambiguous_adversarial,Timeout,unknown_or_ambiguous,timeout_deadline,missing_entity_fk,False,False,False,True,Request timed out checking if order does not exist
+STRESS-235,ambiguous_adversarial,SemanticConstraint,unknown_or_ambiguous,unknown_or_ambiguous,unknown_or_ambiguous,True,True,False,False,Shipping carrier rejected PO Box address format
+STRESS-236,ambiguous_adversarial,,unknown_or_ambiguous,recoverable_syntax,recoverable_syntax,False,False,False,False,Bad JSON syntax near key 'ownership': trailing comma
+STRESS-237,ambiguous_adversarial,,unknown_or_ambiguous,type_string_or_int,type_string_or_int,False,False,False,False,TypeError: expected integer for caller_id parameter
+STRESS-238,ambiguous_adversarial,,unknown_or_ambiguous,authorization_mismatch,authorization_mismatch,False,False,True,True,HTTP 500 Internal Server Error in ownership cache lookup
+STRESS-239,ambiguous_adversarial,,unknown_or_ambiguous,state_http_transient,state_http_transient,False,False,False,False,Rate limit exceeded while fetching missing entity metadata
+STRESS-240,ambiguous_adversarial,,unknown_or_ambiguous,missing_entity_fk,missing_entity_fk,False,False,True,True,Read timeout on foreign key validator microservice

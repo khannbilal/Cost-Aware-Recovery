@@ -1,0 +1,14 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+latency\_slice & unit & count & mean\_inf\_ms & p99\_inf\_ms & mean\_e2e\_ms & p99\_e2e\_ms & slo\_breach\_rate \\
+\midrule
+1\_single\_step & episode & 9450 & 356.850 & 1404.890 & 408.123 & 1558.392 & 0.240 \\
+2\_cascade\_syntax\_then\_semantic & episode & 9450 & 1114.047 & 2589.412 & 1288.454 & 2874.867 & 0.601 \\
+3\_cold\_start & episode & 21 & 830.756 & 1748.698 & 2706.081 & 3763.925 & 0.952 \\
+4a\_pure\_slm\_simple\_events & slm\_event & 4058 & 59.253 & 83.168 & 68.120 & 88.960 & 0.001 \\
+4b\_pure\_slm\_complex\_events & slm\_event & 2850 & 349.986 & 486.516 & 364.371 & 510.414 & 0.143 \\
+4c\_episodes\_with\_slm\_simple & episode & 3531 & 690.653 & 1958.607 & 810.539 & 2314.575 & 0.373 \\
+4d\_episodes\_with\_slm\_complex & episode & 2850 & 600.765 & 2127.703 & 659.077 & 2476.918 & 0.300 \\
+5\_end\_to\_end\_all\_episodes & episode & 18900 & 735.449 & 2472.673 & 848.289 & 2760.445 & 0.421 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,11 @@
+{
+  "model_name": "Qwen/Qwen3-4B-Q4_K_M",
+  "runtime_accelerator": "Tesla_T4",
+  "cold_start_ms": 1820.0,
+  "warm_queue_ms": 4.2,
+  "warm_net_ms": 1.4,
+  "warm_inf_ms": 58.0,
+  "cascade_retry_inf_ms": 345.0,
+  "gpu_vram_used_mb": 447.312,
+  "semantic_drift_prob": 0.22
+}

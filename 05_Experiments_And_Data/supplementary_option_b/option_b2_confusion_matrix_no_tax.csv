@@ -1,0 +1,13 @@
+expected\predicted,authorization_mismatch,missing_entity_fk,numeric_bound_violation,probable_destructive_truncation,recoverable_syntax,state_http_transient,state_partial_write,state_transition_violation,timeout_deadline,type_currency_or_float,type_string_or_int,unknown_or_ambiguous
+authorization_mismatch,3,0,0,0,0,0,0,0,0,0,0,27
+missing_entity_fk,0,5,0,0,0,0,0,0,0,0,0,25
+numeric_bound_violation,0,0,2,0,0,1,0,0,0,0,0,17
+probable_destructive_truncation,0,0,0,5,0,0,0,0,0,0,0,20
+recoverable_syntax,0,0,0,0,12,0,0,0,0,0,0,13
+state_http_transient,0,0,0,0,0,10,0,0,0,0,0,5
+state_partial_write,0,0,0,0,0,0,6,0,0,0,0,4
+state_transition_violation,0,0,0,0,0,0,0,0,0,0,0,20
+timeout_deadline,0,0,0,0,0,0,0,0,9,0,0,1
+type_currency_or_float,0,0,0,0,3,0,0,0,0,8,0,4
+type_string_or_int,0,0,0,0,1,0,0,0,0,0,8,6
+unknown_or_ambiguous,1,2,0,0,4,2,0,0,0,1,2,13

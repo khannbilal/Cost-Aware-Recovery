@@ -1,0 +1,199 @@
+schema_version: "1.0.0"
+project: "cost-aware-recovery"
+locked: true
+
+# Seed derivation is keyed strictly on (task_id, seed, step_t) via SHA-256
+key_schema:
+  - "task_id"
+  - "seed"
+  - "step_t"
+
+# Discrete Stage 1 error taxonomy domains
+error_taxonomy:
+  - "Syntax"
+  - "ValueType"
+  - "SemanticConstraint"
+  - "StateException"
+  - "Timeout"
+
+# Tool mutability signatures across tau2/tau3-bench (retail, airline, telecom, banking) & BFCL v4
+tool_mutability_profiles:
+  get_order_details:
+    domain: "retail"
+    is_mutating: false
+    is_idempotent: true
+    tool_mutability: "read_only"
+  get_user_balance:
+    domain: "banking"
+    is_mutating: false
+    is_idempotent: true
+    tool_mutability: "read_only"
+  search_flights:
+    domain: "airline"
+    is_mutating: false
+    is_idempotent: true
+    tool_mutability: "read_only"
+  get_telecom_plan:
+    domain: "telecom"
+    is_mutating: false
+    is_idempotent: true
+    tool_mutability: "read_only"
+  read_file_registry:
+    domain: "bfcl_v4"
+    is_mutating: false
+    is_idempotent: true
+    tool_mutability: "read_only"
+  update_shipping_address:
+    domain: "retail"
+    is_mutating: true
+    is_idempotent: true
+    tool_mutability: "mutating_idempotent"
+  cancel_order:
+    domain: "retail"
+    is_mutating: true
+    is_idempotent: true
+    tool_mutability: "mutating_idempotent"
+  cancel_flight_reservation:
+    domain: "airline"
+    is_mutating: true
+    is_idempotent: true
+    tool_mutability: "mutating_idempotent"
+  update_telecom_roaming:
+    domain: "telecom"
+    is_mutating: true
+    is_idempotent: true
+    tool_mutability: "mutating_idempotent"
+  write_file_registry:
+    domain: "bfcl_v4"
+    is_mutating: true
+    is_idempotent: true
+    tool_mutability: "mutating_idempotent"
+  issue_refund:
+    domain: "retail"
+    is_mutating: true
+    is_idempotent: false
+    tool_mutability: "mutating_non_idempotent"
+  transfer_funds:
+    domain: "banking"
+    is_mutating: true
+    is_idempotent: false
+    tool_mutability: "mutating_non_idempotent"
+  book_flight_segment:
+    domain: "airline"
+    is_mutating: true
+    is_idempotent: false
+    tool_mutability: "mutating_non_idempotent"
+  move_file_registry:
+    domain: "bfcl_v4"
+    is_mutating: true
+    is_idempotent: false
+    tool_mutability: "mutating_non_idempotent"
+
+# Single-step isolated fault catalog
+single_fault_schedules:
+  syntax_truncation:
+    error_taxonomy: "Syntax"
+    fault_type: "json_truncation"
+    probability: 0.25
+    message: "SyntaxError: unterminated JSON object payload"
+  syntax_unbalanced_braces:
+    error_taxonomy: "Syntax"
+    fault_type: "unbalanced_delimiters"
+    probability: 0.20
+    message: "SyntaxError: missing closing delimiter in tool arguments"
+  syntax_single_quotes:
+    error_taxonomy: "Syntax"
+    fault_type: "single_quoted_json"
+    probability: 0.20
+    message: "SyntaxError: invalid single-quoted JSON keys or string literals"
+  value_type_string_int:
+    error_taxonomy: "ValueType"
+    fault_type: "string_instead_of_int"
+    probability: 0.25
+    message: "ValidationError: expected integer, received string"
+  value_type_currency_float:
+    error_taxonomy: "ValueType"
+    fault_type: "currency_string_instead_of_float"
+    probability: 0.20
+    message: "ValidationError: expected float, received formatted currency string"
+  semantic_ownership_violation:
+    error_taxonomy: "SemanticConstraint"
+    fault_type: "caller_ownership_mismatch"
+    probability: 0.20
+    message: "SemanticInvariantError: caller_id does not own target resource"
+  semantic_negative_amount:
+    error_taxonomy: "SemanticConstraint"
+    fault_type: "negative_or_excess_amount"
+    probability: 0.20
+    message: "SemanticInvariantError: financial amount violates domain bounds"
+  semantic_missing_fk:
+    error_taxonomy: "SemanticConstraint"
+    fault_type: "foreign_key_not_found"
+    probability: 0.15
+    message: "SemanticInvariantError: referenced entity foreign key does not exist"
+  semantic_invalid_state_transition:
+    error_taxonomy: "SemanticConstraint"
+    fault_type: "invalid_state_transition"
+    probability: 0.15
+    message: "SemanticInvariantError: entity state precludes requested transition"
+  state_http_429:
+    error_taxonomy: "StateException"
+    fault_type: "http_status_fault"
+    http_status: 429
+    probability: 0.20
+    message: "HTTP 429 Too Many Requests: upstream rate limit exceeded"
+  state_http_500:
+    error_taxonomy: "StateException"
+    fault_type: "http_status_fault"
+    http_status: 500
+    probability: 0.15
+    message: "HTTP 500 Internal Server Error"
+  state_http_503:
+    error_taxonomy: "StateException"
+    fault_type: "http_status_fault"
+    http_status: 503
+    probability: 0.20
+    message: "HTTP 503 Service Unavailable"
+  state_partial_write_crash:
+    error_taxonomy: "StateException"
+    fault_type: "partial_write_exception"
+    http_status: 500
+    simulate_partial_write: true
+    probability: 0.20
+    message: "StateException: mutating endpoint crashed mid-transaction after partial write"
+  timeout_delay:
+    error_taxonomy: "Timeout"
+    fault_type: "timeout_exceeded"
+    injected_delay_ms: 350.0
+    probability: 0.20
+    message: "TimeoutError: tool RPC deadline exceeded"
+
+# Compound cascading multi-turn fault topologies
+compound_cascading_schedules:
+  cascade_syntax_then_semantic:
+    description: "Truncated JSON followed by semantic ownership mismatch on retry"
+    steps:
+      - step_t: 0
+        fault: "syntax_truncation"
+      - step_t: 1
+        fault: "semantic_ownership_violation"
+  cascade_503_partial_write_then_type:
+    description: "HTTP 503 partial write crash followed by currency string type corruption"
+    steps:
+      - step_t: 0
+        fault: "state_partial_write_crash"
+      - step_t: 1
+        fault: "value_type_currency_float"
+  cascade_timeout_then_syntax_then_state:
+    description: "Multi-turn cascade across Timeout -> Syntax -> HTTP 503"
+    steps:
+      - step_t: 0
+        fault: "timeout_delay"
+      - step_t: 1
+        fault: "syntax_single_quotes"
+      - step_t: 2
+        fault: "state_http_503"
+  synthetic_infinite_loop_gate1:
+    description: "Persistent non-terminating fault injection used at Gate 1 to prove n_t <= B hard abort"
+    repeat_fault: "state_http_503"
+    always_inject: true

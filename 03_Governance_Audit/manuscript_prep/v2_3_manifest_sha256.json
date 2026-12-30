@@ -1,0 +1,243 @@
+{
+  "version": "v2.3_revised",
+  "status": "PAUSED_FOR_V2_3_AUDIT_REVIEW",
+  "default_variant": null,
+  "file_count": 47,
+  "files": [
+    {
+      "relative_path": "04_code/src/governor/primal_dual.py",
+      "size_bytes": 41471,
+      "sha256": "daa916511fa901523ddf9da55a7f0660da606dce62c1ee9fdad62eb9047fc571"
+    },
+    {
+      "relative_path": "04_code/src/governor/__init__.py",
+      "size_bytes": 1320,
+      "sha256": "ede2df3544ef0bf7b1648d6caee1d09fa97e612c3e2aa732ed38219eb37fe723"
+    },
+    {
+      "relative_path": "04_code/src/governor/conformal.py",
+      "size_bytes": 14225,
+      "sha256": "7ae39cc7e03edaef46fd69d93cf651b61ce690f025fcb97d89f77d215fb50a83"
+    },
+    {
+      "relative_path": "04_code/notebooks/03_governor_calibration.ipynb",
+      "size_bytes": 44234,
+      "sha256": "6bb8ee26bc354cbba293bf5e647ac8fb6ac0c84c8eab28c27a141c180629723f"
+    },
+    {
+      "relative_path": "04_code/notebooks/04_benchmark_execution.ipynb",
+      "size_bytes": 53702,
+      "sha256": "8a3e7dbf2c9af0305f988486569ba864e1af7606e48cd40ea0f3e7815411d103"
+    },
+    {
+      "relative_path": "04_code/notebooks/05_statistical_audit_and_reporting.ipynb",
+      "size_bytes": 184291,
+      "sha256": "3fbe696ab07cc49b991e86d219bd83e29dc03ca0c014ae2e580c667a05ea95ae"
+    },
+    {
+      "relative_path": "04_code/tests/test_v2_3_observable_signatures_and_crn.py",
+      "size_bytes": 32029,
+      "sha256": "f6c022b1acc9f464e1e3be057c49991697629dcce26a1fa76282a543ca1105cf"
+    },
+    {
+      "relative_path": "05_experiments_and_data/logs/calibration/calibration_fit_records_v23.json",
+      "size_bytes": 1222437,
+      "sha256": "e62d1fcf88ba65e22c0c07391adc0b89e0fd810144e0831502a13329f743a11e"
+    },
+    {
+      "relative_path": "05_experiments_and_data/logs/calibration/governor_frozen_v23_300ms.json",
+      "size_bytes": 23231,
+      "sha256": "67b6d08383b7164210f792a5f7e9a9494cca19ce010741df379433608eb58f99"
+    },
+    {
+      "relative_path": "05_experiments_and_data/logs/calibration/governor_frozen_v23_500ms.json",
+      "size_bytes": 23230,
+      "sha256": "e0f140f22dd79042d5f57ff6697d0f11a008446a704ad2019a3f8a64365f9272"
+    },
+    {
+      "relative_path": "05_experiments_and_data/logs/calibration/governor_frozen_v23_2000ms.json",
+      "size_bytes": 23217,
+      "sha256": "db9daf18e52bc54c8553ddf96b725c1e56c9bc80afc26dda670fdf3b4b59a5ff"
+    },
+    {
+      "relative_path": "05_experiments_and_data/logs/calibration/governor_frozen_v23_dcal_only_300ms.json",
+      "size_bytes": 23123,
+      "sha256": "7c6d4b4516af608862c7fce2cc440bb4548ca730608cf5bc04d605c42601a8b3"
+    },
+    {
+      "relative_path": "05_experiments_and_data/logs/calibration/governor_frozen_v23_dcal_only_500ms.json",
+      "size_bytes": 23124,
+      "sha256": "f9f417a30d5fbe0c84e489765921d1e02f041a71c766c574833488c06de106f3"
+    },
+    {
+      "relative_path": "05_experiments_and_data/logs/calibration/governor_frozen_v23_dcal_only_2000ms.json",
+      "size_bytes": 23112,
+      "sha256": "23abdc7aa09c91a0f8205155b0bb558b5f36151eefe7e8282a1a03b4bb1b65bd"
+    },
+    {
+      "relative_path": "05_experiments_and_data/datasets/benchmark_results/held_out_eval.parquet",
+      "size_bytes": 852824,
+      "sha256": "b91f9bd8ce2590a4f51d1b8d3e7d53fafef8f143874c1eb937aff1c317a7a775"
+    },
+    {
+      "relative_path": "05_experiments_and_data/datasets/benchmark_results/slm_event_latencies.parquet",
+      "size_bytes": 151827,
+      "sha256": "98f312066c3ae82869fb5f40caf61ae9b0fd4ae983756e87566f4c25306c1616"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/results_table.md",
+      "size_bytes": 8056,
+      "sha256": "faa2dfb965ab3435cdd3ac013e550fbe106fe09bd7749bdd37190a525463dc4e"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/results_table.tex",
+      "size_bytes": 8461,
+      "sha256": "e91b1c7cdafb02b06b5fdb0f3f9acfeb85905c396ad4d57b7ae9fe8b02090e18"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/ablation_and_topology_table.md",
+      "size_bytes": 6342,
+      "sha256": "de9259741fa4e31f22a47a3775f22bab1ea709343a263257091d863e6bc96ed2"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/ablation_and_topology_table.tex",
+      "size_bytes": 7644,
+      "sha256": "1a6050bc71940149b1fdcdd81065cb02e7df504819c01843cf8f9db57be7d6c7"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/hardware_and_conformal_table.md",
+      "size_bytes": 1141,
+      "sha256": "d0ec88bb05f15f8def40c21a35e52108b1c262acf43cb644cd6affe4b703e3ba"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/hardware_and_conformal_table.tex",
+      "size_bytes": 1282,
+      "sha256": "c3ad72bbbde3e2e74f68a4ff8095a9e1860a7637189d1809103c26cae32e3b46"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/latency_5slice_diagnostic.md",
+      "size_bytes": 945,
+      "sha256": "fce2f773440181ce6ccc3096581fa9a0b6d164418198f9ea477182010d10e261"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/latency_5slice_diagnostic.tex",
+      "size_bytes": 982,
+      "sha256": "00ce7e83a090994fcd9384363ce1bb299fb9e0be8a2b3fbff34f6edccb317958"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/v23_primary_ablation_table.md",
+      "size_bytes": 2806,
+      "sha256": "b7061ffa018bbc3bab98370cf3f65cda541bcbe57d49812503b29dcf9e8d2a28"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/v23_primary_ablation_table.tex",
+      "size_bytes": 3291,
+      "sha256": "81a00e7e469de61f7e4ce4bfc76e4da774b307730f00782e95335131a2ed6e59"
+    },
+    {
+      "relative_path": "05_experiments_and_data/tables/hardware_profile_notes.json",
+      "size_bytes": 325,
+      "sha256": "5287e0862edb5de2e9269a78c7818ff57315947c5303e710133107b0dc197822"
+    },
+    {
+      "relative_path": "05_experiments_and_data/figures_raw/pareto_3regime.png",
+      "size_bytes": 255938,
+      "sha256": "49c13540957faf4c933910a2d6962c70382c8951f54e4f8c407358502c60f8a5"
+    },
+    {
+      "relative_path": "05_experiments_and_data/figures_raw/pareto_3regime.pdf",
+      "size_bytes": 23710,
+      "sha256": "650dfe6f6c57e5045e59317d09f20184c12369ad7c8b79fccc339e84a9095b13"
+    },
+    {
+      "relative_path": "05_experiments_and_data/figures_raw/taxonomy_breakdown.png",
+      "size_bytes": 159821,
+      "sha256": "30c3070f5b0d3a5f2e3c2d194af48c24207c96b384a2882992a4e9d8f6a38e08"
+    },
+    {
+      "relative_path": "05_experiments_and_data/figures_raw/taxonomy_breakdown.pdf",
+      "size_bytes": 17835,
+      "sha256": "26fc404e3f1346ae2b6de984225f25495e003cc070316d98a8420aa1b637f85b"
+    },
+    {
+      "relative_path": "05_experiments_and_data/figures_raw/latency_decomposition.png",
+      "size_bytes": 130360,
+      "sha256": "70beb12dd275045b87dda7a762ac8ddc653c42554616b12b075bbb309aadd2a3"
+    },
+    {
+      "relative_path": "05_experiments_and_data/figures_raw/latency_decomposition.pdf",
+      "size_bytes": 16877,
+      "sha256": "28f03704ccf39669ede0315c222e58852da5edaa300536d802f72cf2b204e3b3"
+    },
+    {
+      "relative_path": "01_manuscript/master/tables/table1_results.tex",
+      "size_bytes": 8461,
+      "sha256": "e91b1c7cdafb02b06b5fdb0f3f9acfeb85905c396ad4d57b7ae9fe8b02090e18"
+    },
+    {
+      "relative_path": "01_manuscript/master/tables/table2_ablation_and_topology.tex",
+      "size_bytes": 7644,
+      "sha256": "1a6050bc71940149b1fdcdd81065cb02e7df504819c01843cf8f9db57be7d6c7"
+    },
+    {
+      "relative_path": "01_manuscript/master/tables/table3_hardware_and_conformal.tex",
+      "size_bytes": 1282,
+      "sha256": "c3ad72bbbde3e2e74f68a4ff8095a9e1860a7637189d1809103c26cae32e3b46"
+    },
+    {
+      "relative_path": "01_manuscript/master/tables/table4_v23_primary_ablation.tex",
+      "size_bytes": 3291,
+      "sha256": "81a00e7e469de61f7e4ce4bfc76e4da774b307730f00782e95335131a2ed6e59"
+    },
+    {
+      "relative_path": "01_manuscript/master/figures/fig1_pareto_3regime.png",
+      "size_bytes": 255938,
+      "sha256": "49c13540957faf4c933910a2d6962c70382c8951f54e4f8c407358502c60f8a5"
+    },
+    {
+      "relative_path": "01_manuscript/master/figures/fig1_pareto_3regime.pdf",
+      "size_bytes": 23710,
+      "sha256": "650dfe6f6c57e5045e59317d09f20184c12369ad7c8b79fccc339e84a9095b13"
+    },
+    {
+      "relative_path": "01_manuscript/master/figures/fig2_taxonomy_breakdown.png",
+      "size_bytes": 159821,
+      "sha256": "30c3070f5b0d3a5f2e3c2d194af48c24207c96b384a2882992a4e9d8f6a38e08"
+    },
+    {
+      "relative_path": "01_manuscript/master/figures/fig2_taxonomy_breakdown.pdf",
+      "size_bytes": 17835,
+      "sha256": "26fc404e3f1346ae2b6de984225f25495e003cc070316d98a8420aa1b637f85b"
+    },
+    {
+      "relative_path": "01_manuscript/master/figures/fig3_latency_decomposition.png",
+      "size_bytes": 130360,
+      "sha256": "70beb12dd275045b87dda7a762ac8ddc653c42554616b12b075bbb309aadd2a3"
+    },
+    {
+      "relative_path": "01_manuscript/master/figures/fig3_latency_decomposition.pdf",
+      "size_bytes": 16877,
+      "sha256": "28f03704ccf39669ede0315c222e58852da5edaa300536d802f72cf2b204e3b3"
+    },
+    {
+      "relative_path": "03_governance_audit/stage_reports/gate3_gate3_status.json",
+      "size_bytes": 29276,
+      "sha256": "53e65cd5410db2a4c4d1b97b3d633799c9b10c69440b8530923da671de8b9fbf"
+    },
+    {
+      "relative_path": "03_governance_audit/stage_reports/gate4_gate4_status.json",
+      "size_bytes": 2258,
+      "sha256": "0aefaeff496678361a2d23882f7e59f07c17695fde0a7745c6788a105b365c0a"
+    },
+    {
+      "relative_path": "03_governance_audit/manuscript_prep/v2_2_vs_v2_3_AUDIT.md",
+      "size_bytes": 29679,
+      "sha256": "8a4cd2237821049f81ace1545b4e65b69b9a8624382103fdab136640dc4fb5de"
+    },
+    {
+      "relative_path": "03_governance_audit/manuscript_prompts/RUN_STATE.md",
+      "size_bytes": 6939,
+      "sha256": "a22eb395b0b1efa7c9920a1f14e5cbe8ed6fb0b59b21f5bfb2e945310764f634"
+    }
+  ]
+}

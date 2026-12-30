@@ -1,0 +1,20 @@
+{
+  "sqlite_baseline_hash": "c0bbdaf351d23b7dc12ac11693d1564a41fb690b616d3aa968e362b0c1f65227",
+  "sqlite_pre_branch_hashes": {
+    "DeterministicASTFix": "c0bbdaf351d23b7dc12ac11693d1564a41fb690b616d3aa968e362b0c1f65227",
+    "LocalSLMPatch": "c0bbdaf351d23b7dc12ac11693d1564a41fb690b616d3aa968e362b0c1f65227",
+    "StateRollback": "c0bbdaf351d23b7dc12ac11693d1564a41fb690b616d3aa968e362b0c1f65227",
+    "FrontierReprompt": "c0bbdaf351d23b7dc12ac11693d1564a41fb690b616d3aa968e362b0c1f65227",
+    "AbortGracefully": "c0bbdaf351d23b7dc12ac11693d1564a41fb690b616d3aa968e362b0c1f65227"
+  },
+  "sqlite_final_restored_hash": "c0bbdaf351d23b7dc12ac11693d1564a41fb690b616d3aa968e362b0c1f65227",
+  "cow_baseline_hash": "a88d68702f73f752e85b6cb1a5d2f7e6ec4051573d35782bba47d917e743bb85",
+  "cow_pre_branch_hashes": {
+    "DeterministicASTFix": "a88d68702f73f752e85b6cb1a5d2f7e6ec4051573d35782bba47d917e743bb85",
+    "LocalSLMPatch": "a88d68702f73f752e85b6cb1a5d2f7e6ec4051573d35782bba47d917e743bb85",
+    "StateRollback": "a88d68702f73f752e85b6cb1a5d2f7e6ec4051573d35782bba47d917e743bb85",
+    "FrontierReprompt": "a88d68702f73f752e85b6cb1a5d2f7e6ec4051573d35782bba47d917e743bb85",
+    "AbortGracefully": "a88d68702f73f752e85b6cb1a5d2f7e6ec4051573d35782bba47d917e743bb85"
+  },
+  "cow_final_restored_hash": "a88d68702f73f752e85b6cb1a5d2f7e6ec4051573d35782bba47d917e743bb85"
+}

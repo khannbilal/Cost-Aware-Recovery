@@ -1,0 +1,102 @@
+{
+  "gate4_passed": true,
+  "n_rows": 18900,
+  "n_slm_events": 6908,
+  "n_tasks": 105,
+  "n_app_domains": 4,
+  "n_workloads": 5,
+  "n_tools": 14,
+  "cascade_max_step": 2,
+  "oracle_coverage": {
+    "300": {
+      "oracle_expected_keys": 945,
+      "oracle_hits": 945,
+      "oracle_missing_keys": 0,
+      "oracle_missing_sample": [],
+      "oracle_hit_rate": 1.0
+    },
+    "500": {
+      "oracle_expected_keys": 945,
+      "oracle_hits": 945,
+      "oracle_missing_keys": 0,
+      "oracle_missing_sample": [],
+      "oracle_hit_rate": 1.0
+    },
+    "2000": {
+      "oracle_expected_keys": 945,
+      "oracle_hits": 945,
+      "oracle_missing_keys": 0,
+      "oracle_missing_sample": [],
+      "oracle_hit_rate": 1.0
+    }
+  },
+  "c7_replay_parity_verified": true,
+  "c7_parity_events_checked": 2835,
+  "total_escalations_by_comparator": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 199,
+    "C6_v22_crn": 1019,
+    "C6_v23_dcal_only": 824,
+    "C6_v23_gated": 565,
+    "C6_v23_learned": 777,
+    "C7": 0
+  },
+  "escalated_episodes_by_comparator": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 199,
+    "C6_v22_crn": 902,
+    "C6_v23_dcal_only": 824,
+    "C6_v23_gated": 565,
+    "C6_v23_learned": 777,
+    "C7": 0
+  },
+  "silent_corruption_by_comparator": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 798,
+    "C6_v22_crn": 0,
+    "C6_v23_dcal_only": 0,
+    "C6_v23_gated": 0,
+    "C6_v23_learned": 0,
+    "C7": 0
+  },
+  "read_only_inv_viol_by_comparator": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 342,
+    "C6_v22_crn": 0,
+    "C6_v23_dcal_only": 0,
+    "C6_v23_gated": 0,
+    "C6_v23_learned": 0,
+    "C7": 0
+  },
+  "mutating_sc_by_comparator": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 456,
+    "C6_v22_crn": 0,
+    "C6_v23_dcal_only": 0,
+    "C6_v23_gated": 0,
+    "C6_v23_learned": 0,
+    "C7": 0
+  },
+  "c5_read_only_inv_viol": 342,
+  "c5_mutating_sc": 456,
+  "c6_v22_crn_silent_corruption": 0,
+  "c6_v23_dcal_only_silent_corruption": 0,
+  "c6_v23_learned_silent_corruption": 0,
+  "c6_v23_gated_silent_corruption": 0,
+  "c7_silent_corruption": 0
+}

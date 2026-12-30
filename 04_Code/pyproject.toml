@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cost-aware-recovery"
+version = "0.1.0"
+description = "System 1: Cost-Aware Runtime Recovery for Tool-Using LLM Agents Under Reliability and Latency Constraints"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.2.60,<1.0",
+    "pydantic>=2.7.0,<3.0",
+    "datasets>=3.0.0,<4.0",
+    "pynvml>=11.5.0,<13.0",
+    "scipy>=1.13.0,<2.0",
+    "scikit-learn>=1.5.0,<2.0",
+    "pyarrow>=16.0.0,<20.0",
+    "numpy>=1.26.0,<3.0",
+    "pandas>=2.2.0,<3.0",
+    "pyyaml>=6.0.1,<7.0",
+    "httpx>=0.27.0,<1.0",
+    "matplotlib>=3.9.0,<4.0",
+    "nbformat>=5.10.0,<6.0",
+    "pytest>=8.2.0,<9.0",
+]
+
+[project.optional-dependencies]
+slm-vllm = [
+    "vllm>=0.7.0; sys_platform == 'linux'",
+]
+slm-llamacpp = [
+    "llama-cpp-python>=0.3.0",
+]
+dev = [
+    "pytest>=8.2.0,<9.0",
+    "pytest-cov>=5.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+namespaces = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

@@ -1,0 +1,10 @@
+| latency_slice | unit | count | mean_inf_ms | p99_inf_ms | mean_e2e_ms | p99_e2e_ms | slo_breach_rate |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1_single_step | episode | 9450 | 356.85 | 1404.89 | 408.123 | 1558.39 | 0.240212 |
+| 2_cascade_syntax_then_semantic | episode | 9450 | 1114.05 | 2589.41 | 1288.45 | 2874.87 | 0.601481 |
+| 3_cold_start | episode | 21 | 830.756 | 1748.7 | 2706.08 | 3763.93 | 0.952381 |
+| 4a_pure_slm_simple_events | slm_event | 4058 | 59.2532 | 83.1684 | 68.1198 | 88.9602 | 0.00123213 |
+| 4b_pure_slm_complex_events | slm_event | 2850 | 349.986 | 486.516 | 364.371 | 510.414 | 0.142807 |
+| 4c_episodes_with_slm_simple | episode | 3531 | 690.653 | 1958.61 | 810.539 | 2314.57 | 0.372982 |
+| 4d_episodes_with_slm_complex | episode | 2850 | 600.765 | 2127.7 | 659.077 | 2476.92 | 0.300351 |
+| 5_end_to_end_all_episodes | episode | 18900 | 735.449 | 2472.67 | 848.289 | 2760.44 | 0.420847 |

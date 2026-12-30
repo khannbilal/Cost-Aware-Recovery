@@ -1,0 +1,131 @@
+{
+  "project": "System1_Research",
+  "root_rename": {
+    "old": "SYSTEM_1__RESEARCH",
+    "new": "System1_Research"
+  },
+  "prefix_rules": [
+    {
+      "old": "01_manuscript/master/FULL_MANUSCRIPT_REVIEW.md",
+      "new": "Secret/FULL_MANUSCRIPT_REVIEW.md"
+    },
+    {
+      "old": "01_manuscript/master/review_text/",
+      "new": "Secret/review_text/"
+    },
+    {
+      "old": "01_manuscript/master/",
+      "new": "01_Manuscript/Master/"
+    },
+    {
+      "old": "01_manuscript/journal_wrappers/",
+      "new": "01_Manuscript/Journal_Wrappers/"
+    },
+    {
+      "old": "01_manuscript/_master_build/",
+      "new": "01_Manuscript/Master_Build/"
+    },
+    {
+      "old": "02_submission_packages/_master_build/graphical_abstract/",
+      "new": "02_Submission_Packages/Graphical_Abstract/"
+    },
+    {
+      "old": "02_submission_packages/_master_build/",
+      "new": "01_Manuscript/Master_Build/"
+    },
+    {
+      "old": "02_submission_packages/graphical_abstract/",
+      "new": "02_Submission_Packages/Graphical_Abstract/"
+    },
+    {
+      "old": "02_submission_packages/",
+      "new": "02_Submission_Packages/"
+    },
+    {
+      "old": "03_governance_audit/manuscript_prompts/",
+      "new": "Secret/manuscript_prompts/"
+    },
+    {
+      "old": "03_governance_audit/",
+      "new": "03_Governance_Audit/"
+    },
+    {
+      "old": "04_code/",
+      "new": "04_Code/"
+    },
+    {
+      "old": "05_experiments_and_data/logs/phase1_human_blind_key_SECRET.csv",
+      "new": "Secret/phase1_human_blind_key_SECRET.csv"
+    },
+    {
+      "old": "05_experiments_and_data/logs/archive/exp4_1_pre_recovery/",
+      "new": "Secret/exp4_1_pre_recovery/"
+    },
+    {
+      "old": "05_experiments_and_data/",
+      "new": "05_Experiments_And_Data/"
+    },
+    {
+      "old": "06_releases/",
+      "new": "06_Releases/"
+    },
+    {
+      "old": "archive/",
+      "new": "Secret/archive/"
+    },
+    {
+      "old": "GEMINI.md",
+      "new": "Secret/GEMINI.md"
+    }
+  ],
+  "v2_3_manifest_file_map": {
+    "04_code/src/governor/primal_dual.py": "04_Code/src/governor/primal_dual.py",
+    "04_code/src/governor/__init__.py": "04_Code/src/governor/__init__.py",
+    "04_code/src/governor/conformal.py": "04_Code/src/governor/conformal.py",
+    "04_code/notebooks/03_governor_calibration.ipynb": "04_Code/notebooks/03_governor_calibration.ipynb",
+    "04_code/notebooks/04_benchmark_execution.ipynb": "04_Code/notebooks/04_benchmark_execution.ipynb",
+    "04_code/notebooks/05_statistical_audit_and_reporting.ipynb": "04_Code/notebooks/05_statistical_audit_and_reporting.ipynb",
+    "04_code/tests/test_v2_3_observable_signatures_and_crn.py": "04_Code/tests/test_v2_3_observable_signatures_and_crn.py",
+    "05_experiments_and_data/logs/calibration/calibration_fit_records_v23.json": "05_Experiments_And_Data/logs/calibration/calibration_fit_records_v23.json",
+    "05_experiments_and_data/logs/calibration/governor_frozen_v23_300ms.json": "05_Experiments_And_Data/logs/calibration/governor_frozen_v23_300ms.json",
+    "05_experiments_and_data/logs/calibration/governor_frozen_v23_500ms.json": "05_Experiments_And_Data/logs/calibration/governor_frozen_v23_500ms.json",
+    "05_experiments_and_data/logs/calibration/governor_frozen_v23_2000ms.json": "05_Experiments_And_Data/logs/calibration/governor_frozen_v23_2000ms.json",
+    "05_experiments_and_data/logs/calibration/governor_frozen_v23_dcal_only_300ms.json": "05_Experiments_And_Data/logs/calibration/governor_frozen_v23_dcal_only_300ms.json",
+    "05_experiments_and_data/logs/calibration/governor_frozen_v23_dcal_only_500ms.json": "05_Experiments_And_Data/logs/calibration/governor_frozen_v23_dcal_only_500ms.json",
+    "05_experiments_and_data/logs/calibration/governor_frozen_v23_dcal_only_2000ms.json": "05_Experiments_And_Data/logs/calibration/governor_frozen_v23_dcal_only_2000ms.json",
+    "05_experiments_and_data/datasets/benchmark_results/held_out_eval.parquet": "05_Experiments_And_Data/datasets/benchmark_results/held_out_eval.parquet",
+    "05_experiments_and_data/datasets/benchmark_results/slm_event_latencies.parquet": "05_Experiments_And_Data/datasets/benchmark_results/slm_event_latencies.parquet",
+    "05_experiments_and_data/tables/results_table.md": "05_Experiments_And_Data/tables/results_table.md",
+    "05_experiments_and_data/tables/results_table.tex": "05_Experiments_And_Data/tables/results_table.tex",
+    "05_experiments_and_data/tables/ablation_and_topology_table.md": "05_Experiments_And_Data/tables/ablation_and_topology_table.md",
+    "05_experiments_and_data/tables/ablation_and_topology_table.tex": "05_Experiments_And_Data/tables/ablation_and_topology_table.tex",
+    "05_experiments_and_data/tables/hardware_and_conformal_table.md": "05_Experiments_And_Data/tables/hardware_and_conformal_table.md",
+    "05_experiments_and_data/tables/hardware_and_conformal_table.tex": "05_Experiments_And_Data/tables/hardware_and_conformal_table.tex",
+    "05_experiments_and_data/tables/latency_5slice_diagnostic.md": "05_Experiments_And_Data/tables/latency_5slice_diagnostic.md",
+    "05_experiments_and_data/tables/latency_5slice_diagnostic.tex": "05_Experiments_And_Data/tables/latency_5slice_diagnostic.tex",
+    "05_experiments_and_data/tables/v23_primary_ablation_table.md": "05_Experiments_And_Data/tables/v23_primary_ablation_table.md",
+    "05_experiments_and_data/tables/v23_primary_ablation_table.tex": "05_Experiments_And_Data/tables/v23_primary_ablation_table.tex",
+    "05_experiments_and_data/tables/hardware_profile_notes.json": "05_Experiments_And_Data/tables/hardware_profile_notes.json",
+    "05_experiments_and_data/figures_raw/pareto_3regime.png": "05_Experiments_And_Data/figures_raw/pareto_3regime.png",
+    "05_experiments_and_data/figures_raw/pareto_3regime.pdf": "05_Experiments_And_Data/figures_raw/pareto_3regime.pdf",
+    "05_experiments_and_data/figures_raw/taxonomy_breakdown.png": "05_Experiments_And_Data/figures_raw/taxonomy_breakdown.png",
+    "05_experiments_and_data/figures_raw/taxonomy_breakdown.pdf": "05_Experiments_And_Data/figures_raw/taxonomy_breakdown.pdf",
+    "05_experiments_and_data/figures_raw/latency_decomposition.png": "05_Experiments_And_Data/figures_raw/latency_decomposition.png",
+    "05_experiments_and_data/figures_raw/latency_decomposition.pdf": "05_Experiments_And_Data/figures_raw/latency_decomposition.pdf",
+    "01_manuscript/master/tables/table1_results.tex": "01_Manuscript/Master/tables/table1_results.tex",
+    "01_manuscript/master/tables/table2_ablation_and_topology.tex": "01_Manuscript/Master/tables/table2_ablation_and_topology.tex",
+    "01_manuscript/master/tables/table3_hardware_and_conformal.tex": "01_Manuscript/Master/tables/table3_hardware_and_conformal.tex",
+    "01_manuscript/master/tables/table4_v23_primary_ablation.tex": "01_Manuscript/Master/tables/table4_v23_primary_ablation.tex",
+    "01_manuscript/master/figures/fig1_pareto_3regime.png": "01_Manuscript/Master/figures/fig1_pareto_3regime.png",
+    "01_manuscript/master/figures/fig1_pareto_3regime.pdf": "01_Manuscript/Master/figures/fig1_pareto_3regime.pdf",
+    "01_manuscript/master/figures/fig2_taxonomy_breakdown.png": "01_Manuscript/Master/figures/fig2_taxonomy_breakdown.png",
+    "01_manuscript/master/figures/fig2_taxonomy_breakdown.pdf": "01_Manuscript/Master/figures/fig2_taxonomy_breakdown.pdf",
+    "01_manuscript/master/figures/fig3_latency_decomposition.png": "01_Manuscript/Master/figures/fig3_latency_decomposition.png",
+    "01_manuscript/master/figures/fig3_latency_decomposition.pdf": "01_Manuscript/Master/figures/fig3_latency_decomposition.pdf",
+    "03_governance_audit/stage_reports/gate3_gate3_status.json": "03_Governance_Audit/stage_reports/gate3_gate3_status.json",
+    "03_governance_audit/stage_reports/gate4_gate4_status.json": "03_Governance_Audit/stage_reports/gate4_gate4_status.json",
+    "03_governance_audit/manuscript_prep/v2_2_vs_v2_3_AUDIT.md": "03_Governance_Audit/manuscript_prep/v2_2_vs_v2_3_AUDIT.md",
+    "03_governance_audit/manuscript_prompts/RUN_STATE.md": "Secret/manuscript_prompts/RUN_STATE.md"
+  },
+  "note": "Historical manifests (incl. v2_3_manifest_sha256.json) are preserved unmodified; map old paths via this file to verify unchanged SHA-256 bytes."
+}

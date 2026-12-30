@@ -1,0 +1,16 @@
+{
+  "gate_id": "Gate_1",
+  "transition": "01_to_02",
+  "gate1_passed": true,
+  "zero_split_overlap": true,
+  "snapshot_invariance_verified": true,
+  "budget_termination_verified": true,
+  "pytest_exit_code": 0,
+  "config_hashes": {
+    "budget_and_slos.yaml": "efd866117b65f0af666db24cb3443a4e3dd8bffc02afd029ab37f9da4557a26c",
+    "chaos_schedules.yaml": "805298c243bf66611c09e92685fb3fa486e7fed1d3ca9719b709924cca487d8d",
+    "evaluation_matrix.yaml": "f4ff37fc0bcdb892065845b4d9dc9b8b359e6bccb8a64f20f4e854fa47ba4a76"
+  },
+  "human_approved": true,
+  "next_phase": "LOCKED_AWAITING_HUMAN_INSPECTION"
+}

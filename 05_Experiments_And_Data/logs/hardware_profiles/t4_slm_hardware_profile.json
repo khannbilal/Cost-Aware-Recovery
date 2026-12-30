@@ -1,0 +1,16 @@
+{
+  "gpu_device": "Tesla T4",
+  "backend": "PyTorch 2.14 CUDA 13.0 + BitsAndBytes 4-bit NF4",
+  "model": "Qwen/Qwen3-4B",
+  "vram_baseline_mb": 104.88,
+  "vram_loaded_mb": 2914.88,
+  "vram_delta_mb": 2810.0,
+  "cold_start_ms": 138053.55,
+  "warm_mean_ms": 1979.8,
+  "warm_p50_ms": 1870.85,
+  "warm_p95_ms": 2358.84,
+  "warm_p99_ms": 2410.49,
+  "mean_completion_tokens": 21.0,
+  "ms_per_output_token": 94.28,
+  "sample_output": "<think>\n\n</think>\n\n{\"order_id\": 4821, \"action\": \"void\"}"
+}

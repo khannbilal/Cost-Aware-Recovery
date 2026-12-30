@@ -1,0 +1,2012 @@
+{
+  "workload_provenance": "controlled_synthetic_modeled_on_tau_bench_and_bfcl_v4",
+  "pilot_episodes_n0": 150,
+  "pilot_seeds_per_task": 3,
+  "pilot": [
+    {
+      "task_id": "bfcl_v4_multi_turn_086b1ba43535",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_12908aed91de",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_17eb4386dece",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_265ad61ccc95",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_3e1ee9f1c6bd",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_3fb88478cbf9",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_40978f3dbea3",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_46b7a2e83389",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_55c2187720a7",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_5ce6cfc91dc7",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_70b15e41dfd1",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_77a6255b816c",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_7e96a1c57abb",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_80ad52e49730",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_9127bf9964b3",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_b57f4bd2afc8",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_b7cb4c8de55c",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_b99a831a1eb8",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_de47534f4a9e",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_e32252a607ca",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_e59680f473ce",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_e9899af8b135",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_f93906e0d467",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_fad5b2b7131a",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "tau_bench_airline_597236d39e5a",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_5a938f63b94e",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_7e5a3fc196b7",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_b00be547ef86",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_d548c479f011",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_ecbdff23e540",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_515a83110843",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_659cd6e35510",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_842601e3613e",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_8ac519aec4e1",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_8f3d21c0a7fe",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_c3bde5d0dee5",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_ee798f046f07",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_f223a1d1a4ca",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_09cd309f0ca2",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_47feeebb20da",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "issue_refund",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_5fe3f55051ee",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "update_shipping_address",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_d066520ffc97",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_d4ca01d5c609",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "issue_refund",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_e8f07b3573d8",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "issue_refund",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_f5e325560463",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "issue_refund",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_f644feb3f7aa",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_76315c0aaf5b",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_7ded2a497579",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_c08dc5ca4cc6",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_cc7253ffef34",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    }
+  ],
+  "calibration": [
+    {
+      "task_id": "bfcl_v4_multi_turn_0a1cf19e3fb0",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_0f3970696ed0",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_18f6e644c548",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_1d162581f7cd",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_238f973fb93e",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_24954f815714",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_28c2662ec508",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_495a73123028",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_8eaa036b8643",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_92daf488630f",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_b63f706be6d6",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_de8cca03c4f1",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_df5f2891e72e",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_f533d89db180",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "tau_bench_airline_28748bdd7e42",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_3d7bc10ed54f",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_672060c983de",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_8ba9e41e3188",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_9307b511c69a",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_1c7bb8f889c0",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_2f3ad5c1d39c",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_30f66c69edd2",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_5f1d5b0b6433",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_b4e7540a7d1d",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_b77ea7cc0801",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_ba3a16a4f0b6",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_bb8eda356310",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_c4a2e62c5417",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_129e81b231ba",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "issue_refund",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_412aeabb9661",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_777c98782650",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "update_shipping_address",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_95a3e7ef79fb",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_b7d8fcb48287",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_f5faafacbf56",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_35e9b4cf4eb9",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_51e8e832b28f",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_6549b144f6ac",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_7a2fe31b777e",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_be5c084dfd79",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_c037f582ad8c",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_c40c9ba3f2a0",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_ca20afe0c76d",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_daad11aabd04",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_e5fdc8d29764",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_fc79129b2d26",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    }
+  ],
+  "held_out_test": [
+    {
+      "task_id": "bfcl_v4_multi_turn_0032e4806f4c",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_086914dd936e",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_095a2a75c991",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_0b71840de7f3",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_0d5a6edfb411",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_0dcaeac6a7bd",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_0e2986989ce4",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_1936b21f52b6",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_194b847f28bd",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_1a0ec1d19127",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_211c823bcf59",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_29130b69a29c",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_2b5e38d46682",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_51a72a2e529d",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_5920f58d667c",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_5d2600f040f6",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_6e72654c6348",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_7036b0d72b4f",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_7397b0306123",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_75990ad71443",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_78830ab1a7b3",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_7deb97f8818d",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_903db2e6a4c8",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_9497291d0311",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_97caf7ebbc75",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_a37713ba09b9",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_ad123b7b79db",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_b763a6f850ef",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_c1325b9edccc",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_c7295fc4362e",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_c8169f6d4f44",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_c9c24e83844a",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_ca240e659633",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_cc172e518dfa",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_cd4563db6b34",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_d32a15aa9329",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_e0101bee475a",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_ed8d5f126355",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_f1f111218615",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "write_file_registry",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_f618e94d0f51",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "move_file_registry",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_f80947c946d6",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "bfcl_v4_multi_turn_fbf91c0b53d3",
+      "benchmark": "bfcl_v4",
+      "domain": "multi_turn",
+      "tool_name": "read_file_registry",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "copy_on_write_registry"
+    },
+    {
+      "task_id": "tau_bench_airline_0fe4c0969b4a",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_2090aaff4592",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_447ad7259e65",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_45d0ea19ab16",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_5b407f1fcbe1",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_65c47f2c415d",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_6da7f499b35b",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_88f15c6aec97",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_9f342756c2b7",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_a10a72403593",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_ad29cb37260b",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_cb57e98118f3",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_cf7502d01b70",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_d80b25020514",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_dbafde90ed81",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_dd083f9c3b12",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_e4eedb21c949",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "search_flights",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_e6c4b913a3fc",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "book_flight_segment",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_airline_f2ac754d5475",
+      "benchmark": "tau_bench",
+      "domain": "airline",
+      "tool_name": "cancel_flight_reservation",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_1f0e9d17b7f1",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_2796a63425f2",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_29f2752a944a",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_5667c00f27ee",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_5b21aa60b936",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_92827c7f44c0",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_a0b8f031eeb9",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_ba3c9312c226",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_c69e25b096b6",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_c6d5fabdf624",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_e3ec9111c08b",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "get_user_balance",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_f4ba760cba16",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_banking_fd746cf5598d",
+      "benchmark": "tau_bench",
+      "domain": "banking",
+      "tool_name": "transfer_funds",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_1c288963f83c",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "issue_refund",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_1d7120064f4c",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_219b7cc8d77f",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_2275bd5dfae6",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_4bada9eee105",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "update_shipping_address",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_4d3957d41bb7",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_4de1a22b6489",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_687629693912",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_9aaaa3c226a4",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_9b9f8ee38846",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "update_shipping_address",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_9f348ab10c61",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "cancel_order",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_acfce7c0df62",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "get_order_details",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_ad627f64ffa2",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "update_shipping_address",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_ae10bf5f4865",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "issue_refund",
+      "is_mutating": true,
+      "is_idempotent": false,
+      "tool_mutability": "mutating_non_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_f79d7792acce",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "update_shipping_address",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_retail_f8b21fe4f97d",
+      "benchmark": "tau_bench",
+      "domain": "retail",
+      "tool_name": "update_shipping_address",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_15a749592d34",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_1b2f7726da3e",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_1d50aad0994e",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_21151433032d",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_359c3a438a18",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_49afa0715e47",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_649de3a20714",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_697feb366803",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_724edd603b6c",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_818a2de0e40a",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_9907b8f98f05",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_a42a6f63b7d3",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_ad312598a1e5",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "get_telecom_plan",
+      "is_mutating": false,
+      "is_idempotent": true,
+      "tool_mutability": "read_only",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_e0f2993b38c3",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    },
+    {
+      "task_id": "tau_bench_telecom_e5e790654527",
+      "benchmark": "tau_bench",
+      "domain": "telecom",
+      "tool_name": "update_telecom_roaming",
+      "is_mutating": true,
+      "is_idempotent": true,
+      "tool_mutability": "mutating_idempotent",
+      "env_backend": "sqlite_savepoint"
+    }
+  ],
+  "zero_overlap_verified": true
+}
