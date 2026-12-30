@@ -9,16 +9,35 @@ Adaptive, cost-aware runtime recovery governor for tool-using LLM agents operati
 Rather than treating tool-use failure recovery as a homogeneous frontier-model retry loop, System 1 decouples **statistical cost-aware routing** from **deterministic safety enforcement**:
 
 1. **Contextual Action-Selection Policy (`src/governor/primal_dual.py`)**: Estimates action-specific recovery success probabilities $\hat{p}(a \mid x_t)$ and upper tail latency quantiles $\hat{q}_{0.99}(L_{\text{e2e}} \mid x_t, a)$ over the discrete heterogeneous action set:
-   $$\mathcal{A} = \{\texttt{DeterministicASTFix},\; \texttt{LocalSLMPatch},\; \texttt{StateRollback},\; \texttt{FrontierReprompt},\; \texttt{AbortGracefully}\}$$
+
+```math
+\mathcal{A} = \{\texttt{DeterministicASTFix},\; \texttt{LocalSLMPatch},\; \texttt{StateRollback},\; \texttt{FrontierReprompt},\; \texttt{AbortGracefully}\}
+```
+
 2. **Composite Cost Model (`src/governor/cost_model.py`)**: Evaluates expected operational cost per candidate action:
-   $$C(x_t, a) = c_{\text{tok}}(x_t, a) + c_{\text{compute}}(x_t, a) + \eta \cdot \mathbb{E}[L_{\text{e2e}}(x_t, a)]$$
-3. **Stratified Split-Conformal Risk Filter (`src/governor/conformal.py`)**: Partitions calibration trajectories into strata $g \in \mathcal{G}$ indexed by $(\text{error\_taxonomy}, \text{tool\_mutability})$ with sample size $n_g$. With nonconformity score $s_i(a) = 1 - \hat{p}(a \mid x_i)$ if $y_i = 1$ else $1$, computes the finite-sample quantile:
-   $$\hat{q}_{1-\alpha}^{(g)}(a) = \text{Quantile}\!\left(\{s_i(a)\}_{i \in I_g} \cup \{1\},\; \frac{\lceil (n_g + 1)(1 - \alpha) \rceil}{n_g + 1}\right)$$
+
+```math
+C(x_t, a) = c_{\text{tok}}(x_t, a) + c_{\text{compute}}(x_t, a) + \eta \cdot \mathbb{E}[L_{\text{e2e}}(x_t, a)]
+```
+
+3. **Stratified Split-Conformal Risk Filter (`src/governor/conformal.py`)**: Partitions calibration trajectories into strata $g \in \mathcal{G}$ indexed by (`error_taxonomy`, `tool_mutability`) with sample size $n_g$. With nonconformity score $s_i(a) = 1 - \hat{p}(a \mid x_i)$ if $y_i = 1$ else $1$, computes the finite-sample quantile:
+
+```math
+\hat{q}_{1-\alpha}^{(g)}(a) = \text{Quantile}\!\left(\{s_i(a)\}_{i \in I_g} \cup \{1\},\; \frac{\lceil (n_g + 1)(1 - \alpha) \rceil}{n_g + 1}\right)
+```
+
    At runtime, candidate action $a$ is pruned from $\mathcal{A}_{\text{elig}}(x_t)$ whenever $1 - \hat{p}(a \mid x_t) > \hat{q}_{1-\alpha}^{(g)}(a)$, giving bounded risk $\hat{R}_{1-\alpha}(x_t, a) = \min(1, 1 - \hat{p}(a \mid x_t) + \hat{q}_{1-\alpha}^{(g)}(a))$. *Validity scope: finite-sample stratum-marginal risk control under within-stratum exchangeability.*
+
 4. **Primal-Dual Constrained Selector (`src/governor/primal_dual.py`)**: Selects $a_t^* = \arg\min_{a \in \mathcal{A}_{\text{elig}}(x_t)} J(x_t, a)$ using projected subgradient dual multipliers $(\mu_{\text{rel}}^*, \mu_{\text{lat}}^*) \ge 0$.
+
 5. **Independent 5-Stage Safety Interceptor & Vector Budget Gate (`src/recovery/interceptor.py`, `src/runtime/graph.py`)**: Non-overridable gate enforcing $n_t = (n_{\text{retries}}, n_{\text{tools}}, n_{\text{tokens}}, t_{\text{elapsed}}) \le B$, strict Pydantic V2 schemas, read-only Stage 4 semantic invariants, and mutability-aware transactional rollback (`SAVEPOINT` / `ROLLBACK TO` for SQLite; copy-on-write cloning for BFCL v4) with SHA-256 verification $H(s_t^{(1)}) = \dots = H(s_t^{(k)}) = H(s_t^{(0)})$.
+
 6. **Exhaustive 4-Component Latency Telemetry (`src/telemetry/logger.py`)**: Measures wall-clock duration via `CLOCK_MONOTONIC_RAW` enforcing:
-   $$L_{\text{e2e}} = L_{\text{queue}} + L_{\text{net}} + L_{\text{inf}} + L_{\text{local\_exec}}, \qquad |L_{\text{e2e}} - (L_{\text{queue}} + L_{\text{net}} + L_{\text{inf}} + L_{\text{local\_exec}})| < 0.1\text{ ms}$$
+
+```math
+L_{\text{e2e}} = L_{\text{queue}} + L_{\text{net}} + L_{\text{inf}} + L_{\text{local\_exec}}, \qquad |L_{\text{e2e}} - (L_{\text{queue}} + L_{\text{net}} + L_{\text{inf}} + L_{\text{local\_exec}})| < 0.1\text{ ms}
+```
+
    with explicit `is_cold_start` lifecycle tagging (`all_traffic` and `warm_only` P50/P95/P99 reporting) and `pynvml` GPU VRAM tracking.
 
 ---
@@ -39,15 +58,15 @@ Rather than treating tool-use failure recovery as a homogeneous frontier-model r
 04_Code/
 ├── pyproject.toml
 ├── configs/
-│   ├── budget_and_slos.yaml       # Vector budget B=(4,12,16000,30000.0), 3 SLOs (300/500/2000 ms), cost constants
-│   ├── chaos_schedules.yaml       # Seed-indexed single-step & compound cascading fault topologies
-│   └── evaluation_matrix.yaml     # Comparator/split/power/gate constants
+│   ├── budget_and_slos.yaml      # Vector budget B=(4,12,16000,30000.0), 3 SLOs (300/500/2000 ms), cost constants
+│   ├── chaos_schedules.yaml      # Seed-indexed single-step & compound cascading fault topologies
+│   └── evaluation_matrix.yaml    # Comparator/split/power/gate constants
 ├── src/
-│   ├── telemetry/logger.py        # 4-component & 5-part latency closures (< 0.1 ms)
+│   ├── telemetry/logger.py       # 4-component & 5-part latency closures (< 0.1 ms)
 │   ├── runtime/{state.py, snapshot_env.py, chaos_harness.py, graph.py}
 │   ├── recovery/{ast_repair.py, slm_sidecar.py, rollback.py, interceptor.py}
 │   └── governor/{cost_model.py, conformal.py, primal_dual.py}
-├── tests/                         # 7 test suites (48/48 passing under pytest)
+├── tests/                        # 7 test suites (48/48 passing under pytest)
 │   ├── test_budget_termination.py
 │   ├── test_snapshot_invariance.py
 │   ├── test_latency_accounting.py
@@ -78,9 +97,9 @@ All five notebooks and frozen v2.3 outputs reside under `04_Code/` and `05_Exper
 - **Execution Pipeline:**
   1. `01_scaffolding_and_snapshots.ipynb` — Synthetic corpus, disjoint split manifest (`split_manifest.json`), snapshot invariance & termination checks (`gate1_gate1_status.json`).
   2. `02_slm_profiling_and_interceptor.ipynb` — `SafetyInterceptor` Stage 3–4 checks, latency closure, Profile A/B metadata (`gate2_gate2_status.json`).
-  3. `03_governor_calibration.ipynb` — Expanded de-mirrored calibration (`45` tasks, stratified 22/23 split, task-clustered max-score split-conformal filtering, primal--dual optimization; `gate3_gate3_status.json`).
+  3. `03_governor_calibration.ipynb` — Expanded de-mirrored calibration (`45` tasks, stratified 22/23 split, task-clustered max-score split-conformal filtering, primal-dual optimization; `gate3_gate3_status.json`).
   4. `04_benchmark_execution.ipynb` — Paired 10-comparator evaluation under shared CRN jitter (`held_out_eval.parquet`, `slm_event_latencies.parquet`; `gate4_gate4_status.json`).
-  5. `05_statistical_audit_and_reporting.ipynb` — Two-stage cluster bootstrap (`K=105`), Holm--Bonferroni corrections, Stage 4 ablation, tables, and figures.
+  5. `05_statistical_audit_and_reporting.ipynb` — Two-stage cluster bootstrap (`K=105`), Holm-Bonferroni corrections, Stage 4 ablation, tables, and figures.
 
 ---
 
