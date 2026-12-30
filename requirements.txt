@@ -1,0 +1,22 @@
+# Pinned Colab-ready dependencies for System 1 (cost-aware-recovery)
+# Zero TPU dependencies, zero synthetic pre-training, zero SLM fine-tuning libraries.
+
+langgraph==0.3.34
+pydantic==2.11.3
+datasets==3.5.0
+pynvml==12.0.0
+scipy==1.15.2
+scikit-learn==1.6.1
+pyarrow==19.0.1
+numpy==2.2.4
+pandas==2.2.3
+PyYAML==6.0.2
+httpx==0.28.1
+matplotlib==3.10.1
+nbformat==5.10.4
+pytest==8.3.5
+
+# Off-the-shelf quantized local SLM serving (Colab Linux GPU)
+vllm==0.8.5; sys_platform == "linux"
+# Alternative local GGUF inference backend (uncomment if preferring llama.cpp over vLLM):
+# llama-cpp-python==0.3.8

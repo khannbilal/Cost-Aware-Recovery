@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Safety-Constrained, Cost-Aware Recovery for Tool-Using Language Model Agents"
+message: "If you use this software, benchmark data, or manuscript artifacts, please cite them as below."
+type: software
+authors:
+  - family-names: "Khan"
+    given-names: "Muhammad Bilal"
+    email: "raeesbil5@gmail.com"
+    affiliation: "Independent Researcher, Pakistan"
+date-released: "2026-12-24"
+license: MIT
+version: "2.3"
+repository-code: "https://github.com/khannbilal/Cost-Aware-Recovery"
+# doi: "10.5281/zenodo.<ID>"
